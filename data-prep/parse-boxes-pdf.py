@@ -8,7 +8,7 @@ geojson_template = Template('''{
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [$lat, $lng]
+		   "coordinates": [$lng, $lat]
 	   },
 	   "properties": {
 		   "county": "$county",
@@ -30,7 +30,7 @@ with pdfplumber.open("data-prep/boxes.pdf") as pdf:
       county = row[0]
       name = row[1].replace("\n", " ")
       locType = row[2].upper()
-      address = row[3]
+      address = row[3].replace("\n", " ")
       desc = row[4].replace("\n", " ")
       lat = row[5]
       lng = row[6]

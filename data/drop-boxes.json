@@ -5,7 +5,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1273, -118.382]
+		   "coordinates": [-118.382, 47.1273]
 	   },
 	   "properties": {
 		   "county": "Adams",
@@ -19,7 +19,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.8269898, -119.1689199]
+		   "coordinates": [-119.1689199, 46.8269898]
 	   },
 	   "properties": {
 		   "county": "Adams",
@@ -33,7 +33,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.12741, -118.38041]
+		   "coordinates": [-118.38041, 47.12741]
 	   },
 	   "properties": {
 		   "county": "Adams",
@@ -47,7 +47,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.12831711, -118.378471]
+		   "coordinates": [-118.378471, 47.12831711]
 	   },
 	   "properties": {
 		   "county": "Adams",
@@ -61,7 +61,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.97203634, -118.6165847]
+		   "coordinates": [-118.6165847, 46.97203634]
 	   },
 	   "properties": {
 		   "county": "Adams",
@@ -75,7 +75,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.75216825, -118.3143685]
+		   "coordinates": [-118.3143685, 46.75216825]
 	   },
 	   "properties": {
 		   "county": "Adams",
@@ -89,7 +89,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.8269898, -119.1689199]
+		   "coordinates": [-119.1689199, 46.8269898]
 	   },
 	   "properties": {
 		   "county": "Adams",
@@ -103,7 +103,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.13563539, -117.1317369]
+		   "coordinates": [-117.1317369, 46.13563539]
 	   },
 	   "properties": {
 		   "county": "Asotin",
@@ -117,7 +117,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.3403, -117.056]
+		   "coordinates": [-117.056, 46.3403]
 	   },
 	   "properties": {
 		   "county": "Asotin",
@@ -131,7 +131,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.34051825, -117.0534561]
+		   "coordinates": [-117.0534561, 46.34051825]
 	   },
 	   "properties": {
 		   "county": "Asotin",
@@ -145,7 +145,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.41370703, -117.0436376]
+		   "coordinates": [-117.0436376, 46.41370703]
 	   },
 	   "properties": {
 		   "county": "Asotin",
@@ -159,7 +159,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.39126555, -117.08124]
+		   "coordinates": [-117.08124, 46.39126555]
 	   },
 	   "properties": {
 		   "county": "Asotin",
@@ -173,7 +173,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.2346177, -119.2790898]
+		   "coordinates": [-119.2790898, 46.2346177]
 	   },
 	   "properties": {
 		   "county": "Benton",
@@ -187,7 +187,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.263932, -119.490154]
+		   "coordinates": [-119.490154, 46.263932]
 	   },
 	   "properties": {
 		   "county": "Benton",
@@ -201,7 +201,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.223356, -119.218338]
+		   "coordinates": [-119.218338, 46.223356]
 	   },
 	   "properties": {
 		   "county": "Benton",
@@ -215,7 +215,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.222478, -119.220291]
+		   "coordinates": [-119.220291, 46.222478]
 	   },
 	   "properties": {
 		   "county": "Benton",
@@ -229,7 +229,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.15388998, -119.0340845]
+		   "coordinates": [-119.0340845, 46.15388998]
 	   },
 	   "properties": {
 		   "county": "Benton",
@@ -243,7 +243,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.2899, -119.274]
+		   "coordinates": [-119.274, 46.2899]
 	   },
 	   "properties": {
 		   "county": "Benton",
@@ -257,7 +257,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.203163, -119.118682]
+		   "coordinates": [-119.118682, 46.203163]
 	   },
 	   "properties": {
 		   "county": "Benton",
@@ -271,7 +271,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.2036, -119.771]
+		   "coordinates": [-119.771, 46.2036]
 	   },
 	   "properties": {
 		   "county": "Benton",
@@ -285,7 +285,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.180283, -119.187683]
+		   "coordinates": [-119.187683, 46.180283]
 	   },
 	   "properties": {
 		   "county": "Benton",
@@ -299,7 +299,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.272741, -119.370993]
+		   "coordinates": [-119.370993, 46.272741]
 	   },
 	   "properties": {
 		   "county": "Benton",
@@ -313,7 +313,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.296514, -119.338011]
+		   "coordinates": [-119.338011, 46.296514]
 	   },
 	   "properties": {
 		   "county": "Benton",
@@ -327,7 +327,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.332656, -119.265358]
+		   "coordinates": [-119.265358, 46.332656]
 	   },
 	   "properties": {
 		   "county": "Benton",
@@ -341,7 +341,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.332375, -119.264427]
+		   "coordinates": [-119.264427, 46.332375]
 	   },
 	   "properties": {
 		   "county": "Benton",
@@ -355,7 +355,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.5212, -120.468]
+		   "coordinates": [-120.468, 47.5212]
 	   },
 	   "properties": {
 		   "county": "Chelan",
@@ -369,7 +369,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.8413, -120.018]
+		   "coordinates": [-120.018, 47.8413]
 	   },
 	   "properties": {
 		   "county": "Chelan",
@@ -383,7 +383,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.422, -120.315]
+		   "coordinates": [-120.315, 47.422]
 	   },
 	   "properties": {
 		   "county": "Chelan",
@@ -397,7 +397,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.4221, -120.315]
+		   "coordinates": [-120.315, 47.4221]
 	   },
 	   "properties": {
 		   "county": "Chelan",
@@ -411,7 +411,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.6759, -120.209]
+		   "coordinates": [-120.209, 47.6759]
 	   },
 	   "properties": {
 		   "county": "Chelan",
@@ -425,7 +425,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.5955, -120.664]
+		   "coordinates": [-120.664, 47.5955]
 	   },
 	   "properties": {
 		   "county": "Chelan",
@@ -439,7 +439,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.886053, -120.162137]
+		   "coordinates": [-120.162137, 47.886053]
 	   },
 	   "properties": {
 		   "county": "Chelan",
@@ -453,7 +453,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.4233, -120.314]
+		   "coordinates": [-120.314, 47.4233]
 	   },
 	   "properties": {
 		   "county": "Chelan",
@@ -467,7 +467,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.2516941, -124.2605305]
+		   "coordinates": [-124.2605305, 48.2516941]
 	   },
 	   "properties": {
 		   "county": "Clallam",
@@ -481,7 +481,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.1159, -123.433]
+		   "coordinates": [-123.433, 48.1159]
 	   },
 	   "properties": {
 		   "county": "Clallam",
@@ -495,7 +495,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.07951028, -123.167605]
+		   "coordinates": [-123.167605, 48.07951028]
 	   },
 	   "properties": {
 		   "county": "Clallam",
@@ -509,7 +509,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.9498808, -124.3792338]
+		   "coordinates": [-124.3792338, 47.9498808]
 	   },
 	   "properties": {
 		   "county": "Clallam",
@@ -523,7 +523,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.36563591, -124.6076319]
+		   "coordinates": [-124.6076319, 48.36563591]
 	   },
 	   "properties": {
 		   "county": "Clallam",
@@ -537,7 +537,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.1159, -123.433]
+		   "coordinates": [-123.433, 48.1159]
 	   },
 	   "properties": {
 		   "county": "Clallam",
@@ -551,7 +551,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.11521968, -123.4325977]
+		   "coordinates": [-123.4325977, 48.11521968]
 	   },
 	   "properties": {
 		   "county": "Clallam",
@@ -565,7 +565,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.11528414, -123.4324421]
+		   "coordinates": [-123.4324421, 48.11528414]
 	   },
 	   "properties": {
 		   "county": "Clallam",
@@ -579,7 +579,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.26241671, -124.3073466]
+		   "coordinates": [-124.3073466, 48.26241671]
 	   },
 	   "properties": {
 		   "county": "Clallam",
@@ -593,7 +593,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.07869819, -123.1172709]
+		   "coordinates": [-123.1172709, 48.07869819]
 	   },
 	   "properties": {
 		   "county": "Clallam",
@@ -607,7 +607,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.6318, -122.676]
+		   "coordinates": [-122.676, 45.6318]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -621,7 +621,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.9133185, -122.4453191]
+		   "coordinates": [-122.4453191, 45.9133185]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -635,7 +635,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.78109632, -122.5426414]
+		   "coordinates": [-122.5426414, 45.78109632]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -649,7 +649,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.7309851, -122.5514815]
+		   "coordinates": [-122.5514815, 45.7309851]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -663,7 +663,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.5867, -122.404]
+		   "coordinates": [-122.404, 45.5867]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -677,7 +677,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.5810753, -122.383089]
+		   "coordinates": [-122.383089, 45.5810753]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -691,7 +691,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.623239, -122.5353031]
+		   "coordinates": [-122.5353031, 45.623239]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -705,7 +705,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.635986, -122.65255]
+		   "coordinates": [-122.65255, 45.635986]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -719,7 +719,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.6319, -122.677]
+		   "coordinates": [-122.677, 45.6319]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -733,7 +733,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.6846439, -122.5556213]
+		   "coordinates": [-122.5556213, 45.6846439]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -747,7 +747,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.5945, -122.505]
+		   "coordinates": [-122.505, 45.5945]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -761,7 +761,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.6918, -122.664]
+		   "coordinates": [-122.664, 45.6918]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -775,7 +775,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.7392355, -122.4876325]
+		   "coordinates": [-122.4876325, 45.7392355]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -789,7 +789,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.8630262, -122.6609602]
+		   "coordinates": [-122.6609602, 45.8630262]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -803,7 +803,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.6763741, -122.5010951]
+		   "coordinates": [-122.5010951, 45.6763741]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -817,7 +817,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.81770266, -122.6828933]
+		   "coordinates": [-122.6828933, 45.81770266]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -831,7 +831,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.81588959, -122.7416604]
+		   "coordinates": [-122.7416604, 45.81588959]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -845,7 +845,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.61777854, -122.4742759]
+		   "coordinates": [-122.4742759, 45.61777854]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -859,7 +859,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.7078764, -122.7041342]
+		   "coordinates": [-122.7041342, 45.7078764]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -873,7 +873,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.6565, -122.584]
+		   "coordinates": [-122.584, 45.6565]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -887,7 +887,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.57936263, -122.3541005]
+		   "coordinates": [-122.3541005, 45.57936263]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -901,7 +901,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.728331, -122.637638]
+		   "coordinates": [-122.637638, 45.728331]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -915,14 +915,13 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.73214332, -122.6363172]
+		   "coordinates": [-122.6363172, 45.73214332]
 	   },
 	   "properties": {
 		   "county": "Clark",
            "name": "WSU Vancouver Student Engagement Center",
            "locType": "VOTING CENTER",
-           "address": "14204 NE Salmon Creek Avenue, Vancouver, WA
-98686",
+           "address": "14204 NE Salmon Creek Avenue, Vancouver, WA 98686",
            "description": "Student Engagement Center - Firstenburg Student Commons area Location to assist with printing online replacement ballots."
 	   }
    },
@@ -930,7 +929,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.866945, -122.411381]
+		   "coordinates": [-122.411381, 45.866945]
 	   },
 	   "properties": {
 		   "county": "Clark",
@@ -944,7 +943,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.319261, -117.982179]
+		   "coordinates": [-117.982179, 46.319261]
 	   },
 	   "properties": {
 		   "county": "Columbia",
@@ -958,7 +957,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.319261, -117.982179]
+		   "coordinates": [-117.982179, 46.319261]
 	   },
 	   "properties": {
 		   "county": "Columbia",
@@ -972,7 +971,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.5193, -118.128]
+		   "coordinates": [-118.128, 46.5193]
 	   },
 	   "properties": {
 		   "county": "Columbia",
@@ -986,7 +985,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.1391, -122.938]
+		   "coordinates": [-122.938, 46.1391]
 	   },
 	   "properties": {
 		   "county": "Cowlitz",
@@ -1000,7 +999,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.2751, -122.91]
+		   "coordinates": [-122.91, 46.2751]
 	   },
 	   "properties": {
 		   "county": "Cowlitz",
@@ -1014,7 +1013,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.145779, -122.90947]
+		   "coordinates": [-122.90947, 46.145779]
 	   },
 	   "properties": {
 		   "county": "Cowlitz",
@@ -1028,7 +1027,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.0113, -122.846]
+		   "coordinates": [-122.846, 46.0113]
 	   },
 	   "properties": {
 		   "county": "Cowlitz",
@@ -1042,7 +1041,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.1451, -122.91]
+		   "coordinates": [-122.91, 46.1451]
 	   },
 	   "properties": {
 		   "county": "Cowlitz",
@@ -1056,7 +1055,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.146084, -122.909343]
+		   "coordinates": [-122.909343, 46.146084]
 	   },
 	   "properties": {
 		   "county": "Cowlitz",
@@ -1070,7 +1069,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.1393, -122.938]
+		   "coordinates": [-122.938, 46.1393]
 	   },
 	   "properties": {
 		   "county": "Cowlitz",
@@ -1084,7 +1083,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.3734, -123.043]
+		   "coordinates": [-123.043, 46.3734]
 	   },
 	   "properties": {
 		   "county": "Cowlitz",
@@ -1098,7 +1097,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.9012, -122.749]
+		   "coordinates": [-122.749, 45.9012]
 	   },
 	   "properties": {
 		   "county": "Cowlitz",
@@ -1112,7 +1111,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.0097, -119.674]
+		   "coordinates": [-119.674, 48.0097]
 	   },
 	   "properties": {
 		   "county": "Douglas",
@@ -1126,7 +1125,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.9637, -118.989]
+		   "coordinates": [-118.989, 47.9637]
 	   },
 	   "properties": {
 		   "county": "Douglas",
@@ -1140,7 +1139,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.6463, -120.069]
+		   "coordinates": [-120.069, 47.6463]
 	   },
 	   "properties": {
 		   "county": "Douglas",
@@ -1154,7 +1153,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.6463, -120.069]
+		   "coordinates": [-120.069, 47.6463]
 	   },
 	   "properties": {
 		   "county": "Douglas",
@@ -1168,7 +1167,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.4174, -120.29]
+		   "coordinates": [-120.29, 47.4174]
 	   },
 	   "properties": {
 		   "county": "Douglas",
@@ -1182,7 +1181,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.43482032, -120.3009289]
+		   "coordinates": [-120.3009289, 47.43482032]
 	   },
 	   "properties": {
 		   "county": "Douglas",
@@ -1196,7 +1195,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.8116, -119.637]
+		   "coordinates": [-119.637, 47.8116]
 	   },
 	   "properties": {
 		   "county": "Douglas",
@@ -1210,7 +1209,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.40778297, -120.2867914]
+		   "coordinates": [-120.2867914, 47.40778297]
 	   },
 	   "properties": {
 		   "county": "Douglas",
@@ -1224,7 +1223,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.43366055, -120.3015017]
+		   "coordinates": [-120.3015017, 47.43366055]
 	   },
 	   "properties": {
 		   "county": "Douglas",
@@ -1238,7 +1237,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.3754, -120.144]
+		   "coordinates": [-120.144, 47.3754]
 	   },
 	   "properties": {
 		   "county": "Douglas",
@@ -1252,7 +1251,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.8853, -118.609]
+		   "coordinates": [-118.609, 48.8853]
 	   },
 	   "properties": {
 		   "county": "Ferry",
@@ -1266,7 +1265,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.9935, -118.507]
+		   "coordinates": [-118.507, 48.9935]
 	   },
 	   "properties": {
 		   "county": "Ferry",
@@ -1280,7 +1279,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.649, -118.734]
+		   "coordinates": [-118.734, 48.649]
 	   },
 	   "properties": {
 		   "county": "Ferry",
@@ -1294,7 +1293,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.296817, -118.204002]
+		   "coordinates": [-118.204002, 48.296817]
 	   },
 	   "properties": {
 		   "county": "Ferry",
@@ -1308,7 +1307,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.07760947, -118.6856028]
+		   "coordinates": [-118.6856028, 48.07760947]
 	   },
 	   "properties": {
 		   "county": "Ferry",
@@ -1322,7 +1321,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.8659884, -118.2013055]
+		   "coordinates": [-118.2013055, 48.8659884]
 	   },
 	   "properties": {
 		   "county": "Ferry",
@@ -1336,7 +1335,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.6441, -118.737]
+		   "coordinates": [-118.737, 48.6441]
 	   },
 	   "properties": {
 		   "county": "Ferry",
@@ -1350,7 +1349,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.23177, -119.09107]
+		   "coordinates": [-119.09107, 46.23177]
 	   },
 	   "properties": {
 		   "county": "Franklin",
@@ -1364,7 +1363,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.66339, -118.86769]
+		   "coordinates": [-118.86769, 46.66339]
 	   },
 	   "properties": {
 		   "county": "Franklin",
@@ -1378,7 +1377,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.23742, -119.09571]
+		   "coordinates": [-119.09571, 46.23742]
 	   },
 	   "properties": {
 		   "county": "Franklin",
@@ -1392,7 +1391,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.231686, -119.091137]
+		   "coordinates": [-119.091137, 46.231686]
 	   },
 	   "properties": {
 		   "county": "Franklin",
@@ -1406,7 +1405,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.24744, -119.2016]
+		   "coordinates": [-119.2016, 46.24744]
 	   },
 	   "properties": {
 		   "county": "Franklin",
@@ -1420,7 +1419,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.64321137, -118.5581582]
+		   "coordinates": [-118.5581582, 46.64321137]
 	   },
 	   "properties": {
 		   "county": "Franklin",
@@ -1434,7 +1433,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.57835, -119.00563]
+		   "coordinates": [-119.00563, 46.57835]
 	   },
 	   "properties": {
 		   "county": "Franklin",
@@ -1448,7 +1447,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.26913, -119.17678]
+		   "coordinates": [-119.17678, 46.26913]
 	   },
 	   "properties": {
 		   "county": "Franklin",
@@ -1462,7 +1461,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.474969, -117.600149]
+		   "coordinates": [-117.600149, 46.474969]
 	   },
 	   "properties": {
 		   "county": "Garfield",
@@ -1476,7 +1475,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.47491, -117.599953]
+		   "coordinates": [-117.599953, 46.47491]
 	   },
 	   "properties": {
 		   "county": "Garfield",
@@ -1490,7 +1489,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.610988, -119.294259]
+		   "coordinates": [-119.294259, 47.610988]
 	   },
 	   "properties": {
 		   "county": "Grant",
@@ -1504,7 +1503,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.93150158, -119.0388165]
+		   "coordinates": [-119.0388165, 47.93150158]
 	   },
 	   "properties": {
 		   "county": "Grant",
@@ -1518,7 +1517,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.080272, -119.855371]
+		   "coordinates": [-119.855371, 47.080272]
 	   },
 	   "properties": {
 		   "county": "Grant",
@@ -1532,7 +1531,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.93736359, -119.0075324]
+		   "coordinates": [-119.0075324, 47.93736359]
 	   },
 	   "properties": {
 		   "county": "Grant",
@@ -1546,7 +1545,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.322241, -119.553089]
+		   "coordinates": [-119.553089, 47.322241]
 	   },
 	   "properties": {
 		   "county": "Grant",
@@ -1560,7 +1559,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.32184, -119.553457]
+		   "coordinates": [-119.553457, 47.32184]
 	   },
 	   "properties": {
 		   "county": "Grant",
@@ -1574,7 +1573,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.68852248, -119.1088328]
+		   "coordinates": [-119.1088328, 47.68852248]
 	   },
 	   "properties": {
 		   "county": "Grant",
@@ -1588,7 +1587,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.408245, -118.984332]
+		   "coordinates": [-118.984332, 47.408245]
 	   },
 	   "properties": {
 		   "county": "Grant",
@@ -1602,7 +1601,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.737683, -119.904502]
+		   "coordinates": [-119.904502, 46.737683]
 	   },
 	   "properties": {
 		   "county": "Grant",
@@ -1616,7 +1615,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1313, -119.274]
+		   "coordinates": [-119.274, 47.1313]
 	   },
 	   "properties": {
 		   "county": "Grant",
@@ -1630,7 +1629,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2356, -119.853]
+		   "coordinates": [-119.853, 47.2356]
 	   },
 	   "properties": {
 		   "county": "Grant",
@@ -1644,7 +1643,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.899912, -119.628322]
+		   "coordinates": [-119.628322, 46.899912]
 	   },
 	   "properties": {
 		   "county": "Grant",
@@ -1658,7 +1657,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.387094, -119.485769]
+		   "coordinates": [-119.485769, 47.387094]
 	   },
 	   "properties": {
 		   "county": "Grant",
@@ -1672,7 +1671,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.970709, -119.041533]
+		   "coordinates": [-119.041533, 46.970709]
 	   },
 	   "properties": {
 		   "county": "Grant",
@@ -1686,7 +1685,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.421862, -119.125903]
+		   "coordinates": [-119.125903, 47.421862]
 	   },
 	   "properties": {
 		   "county": "Grant",
@@ -1700,7 +1699,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.976516, -123.81421]
+		   "coordinates": [-123.81421, 46.976516]
 	   },
 	   "properties": {
 		   "county": "Grays Harbor",
@@ -1714,7 +1713,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.954931, -123.770023]
+		   "coordinates": [-123.770023, 46.954931]
 	   },
 	   "properties": {
 		   "county": "Grays Harbor",
@@ -1728,7 +1727,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.0049, -123.403]
+		   "coordinates": [-123.403, 47.0049]
 	   },
 	   "properties": {
 		   "county": "Grays Harbor",
@@ -1742,7 +1741,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.9814, -123.601]
+		   "coordinates": [-123.601, 46.9814]
 	   },
 	   "properties": {
 		   "county": "Grays Harbor",
@@ -1756,7 +1755,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.9752, -123.868]
+		   "coordinates": [-123.868, 46.9752]
 	   },
 	   "properties": {
 		   "county": "Grays Harbor",
@@ -1770,7 +1769,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.054489, -123.26509]
+		   "coordinates": [-123.26509, 47.054489]
 	   },
 	   "properties": {
 		   "county": "Grays Harbor",
@@ -1784,7 +1783,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.9816, -123.602]
+		   "coordinates": [-123.602, 46.9816]
 	   },
 	   "properties": {
 		   "county": "Grays Harbor",
@@ -1798,7 +1797,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.8397, -123.233]
+		   "coordinates": [-123.233, 46.8397]
 	   },
 	   "properties": {
 		   "county": "Grays Harbor",
@@ -1812,7 +1811,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.00097506, -124.1611076]
+		   "coordinates": [-124.1611076, 47.00097506]
 	   },
 	   "properties": {
 		   "county": "Grays Harbor",
@@ -1826,7 +1825,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.338918, -124.286532]
+		   "coordinates": [-124.286532, 47.338918]
 	   },
 	   "properties": {
 		   "county": "Grays Harbor",
@@ -1840,7 +1839,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.8916, -124.104]
+		   "coordinates": [-124.104, 46.8916]
 	   },
 	   "properties": {
 		   "county": "Grays Harbor",
@@ -1854,7 +1853,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.214903, -122.478282]
+		   "coordinates": [-122.478282, 48.214903]
 	   },
 	   "properties": {
 		   "county": "Island",
@@ -1868,7 +1867,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.21655, -122.68653]
+		   "coordinates": [-122.68653, 48.21655]
 	   },
 	   "properties": {
 		   "county": "Island",
@@ -1882,7 +1881,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.216518, -122.686328]
+		   "coordinates": [-122.686328, 48.216518]
 	   },
 	   "properties": {
 		   "county": "Island",
@@ -1896,7 +1895,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.991044, -122.39533]
+		   "coordinates": [-122.39533, 47.991044]
 	   },
 	   "properties": {
 		   "county": "Island",
@@ -1910,7 +1909,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.039791, -122.406781]
+		   "coordinates": [-122.406781, 48.039791]
 	   },
 	   "properties": {
 		   "county": "Island",
@@ -1924,7 +1923,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.29058, -122.64708]
+		   "coordinates": [-122.64708, 48.29058]
 	   },
 	   "properties": {
 		   "county": "Island",
@@ -1938,7 +1937,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.008917, -122.534852]
+		   "coordinates": [-122.534852, 48.008917]
 	   },
 	   "properties": {
 		   "county": "Island",
@@ -1952,7 +1951,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.69798, -122.89704]
+		   "coordinates": [-122.89704, 47.69798]
 	   },
 	   "properties": {
 		   "county": "Jefferson",
@@ -1966,7 +1965,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.740727, -124.412578]
+		   "coordinates": [-124.412578, 47.740727]
 	   },
 	   "properties": {
 		   "county": "Jefferson",
@@ -1980,7 +1979,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.1122, -122.76748]
+		   "coordinates": [-122.76748, 48.1122]
 	   },
 	   "properties": {
 		   "county": "Jefferson",
@@ -1994,7 +1993,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.11231, -122.76785]
+		   "coordinates": [-122.76785, 48.11231]
 	   },
 	   "properties": {
 		   "county": "Jefferson",
@@ -2008,7 +2007,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.03273, -122.77285]
+		   "coordinates": [-122.77285, 48.03273]
 	   },
 	   "properties": {
 		   "county": "Jefferson",
@@ -2022,7 +2021,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.04363, -122.69161]
+		   "coordinates": [-122.69161, 48.04363]
 	   },
 	   "properties": {
 		   "county": "Jefferson",
@@ -2036,7 +2035,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.89133, -122.73187]
+		   "coordinates": [-122.73187, 47.89133]
 	   },
 	   "properties": {
 		   "county": "Jefferson",
@@ -2050,7 +2049,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.82165, -122.87918]
+		   "coordinates": [-122.87918, 47.82165]
 	   },
 	   "properties": {
 		   "county": "Jefferson",
@@ -2064,7 +2063,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.53914, -124.33267]
+		   "coordinates": [-124.33267, 47.53914]
 	   },
 	   "properties": {
 		   "county": "Jefferson",
@@ -2078,7 +2077,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.92016, -122.70237]
+		   "coordinates": [-122.70237, 47.92016]
 	   },
 	   "properties": {
 		   "county": "Jefferson",
@@ -2092,7 +2091,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.607981, -122.316133]
+		   "coordinates": [-122.316133, 47.607981]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2106,14 +2105,13 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.561067, -122.387843]
+		   "coordinates": [-122.387843, 47.561067]
 	   },
 	   "properties": {
 		   "county": "King",
            "name": "Alaska Junction",
            "locType": "DROP BOX",
-           "address": "Corner of SW Alaska St and 44th Ave SW, Seattle, WA
-98116",
+           "address": "Corner of SW Alaska St and 44th Ave SW, Seattle, WA 98116",
            "description": ""
 	   }
    },
@@ -2121,7 +2119,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2716822, -122.2540566]
+		   "coordinates": [-122.2540566, 47.2716822]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2135,7 +2133,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.423046, -122.298014]
+		   "coordinates": [-122.298014, 47.423046]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2149,7 +2147,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2985166, -122.2176449]
+		   "coordinates": [-122.2176449, 47.2985166]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2163,7 +2161,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.321171, -122.226406]
+		   "coordinates": [-122.226406, 47.321171]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2177,7 +2175,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.29348056, -122.2383102]
+		   "coordinates": [-122.2383102, 47.29348056]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2191,14 +2189,13 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.669987, -122.384662]
+		   "coordinates": [-122.384662, 47.669987]
 	   },
 	   "properties": {
 		   "county": "King",
            "name": "Ballard Branch Library",
            "locType": "DROP BOX",
-           "address": "Corner of NW 57th St and 22nd Ave NW, Seattle, WA
-98107",
+           "address": "Corner of NW 57th St and 22nd Ave NW, Seattle, WA 98107",
            "description": ""
 	   }
    },
@@ -2206,7 +2203,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.577831, -122.311878]
+		   "coordinates": [-122.311878, 47.577831]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2220,7 +2217,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.583722, -122.145105]
+		   "coordinates": [-122.145105, 47.583722]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2234,7 +2231,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.58411, -122.14608]
+		   "coordinates": [-122.14608, 47.58411]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2248,7 +2245,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.620411, -122.193866]
+		   "coordinates": [-122.193866, 47.620411]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2262,7 +2259,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.6149967, -122.3430809]
+		   "coordinates": [-122.3430809, 47.6149967]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2276,7 +2273,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.72420862, -122.2315667]
+		   "coordinates": [-122.2315667, 47.72420862]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2290,7 +2287,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.3117372, -122.0126544]
+		   "coordinates": [-122.0126544, 47.3117372]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2304,7 +2301,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.76045, -122.21063]
+		   "coordinates": [-122.21063, 47.76045]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2318,7 +2315,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.495338, -122.307668]
+		   "coordinates": [-122.307668, 47.495338]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2332,7 +2329,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.723081, -122.356288]
+		   "coordinates": [-122.356288, 47.723081]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2346,7 +2343,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.4669323, -122.3402963]
+		   "coordinates": [-122.3402963, 47.4669323]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2360,7 +2357,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.65047, -121.91217]
+		   "coordinates": [-121.91217, 47.65047]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2374,7 +2371,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.3590652, -122.1221107]
+		   "coordinates": [-122.1221107, 47.3590652]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2388,7 +2385,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.6177762, -122.1301479]
+		   "coordinates": [-122.1301479, 47.6177762]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2402,7 +2399,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.40748155, -122.3196103]
+		   "coordinates": [-122.3196103, 47.40748155]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2416,7 +2413,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.7400194, -121.9874534]
+		   "coordinates": [-121.9874534, 47.7400194]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2430,7 +2427,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.203416, -121.9876613]
+		   "coordinates": [-121.9876613, 47.203416]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2444,7 +2441,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.450586, -122.154817]
+		   "coordinates": [-122.154817, 47.450586]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2458,7 +2455,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.568585, -121.893767]
+		   "coordinates": [-121.893767, 47.568585]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2472,7 +2469,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.315742, -122.320815]
+		   "coordinates": [-122.320815, 47.315742]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2486,7 +2483,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.304139, -122.325417]
+		   "coordinates": [-122.325417, 47.304139]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2500,7 +2497,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.607722, -122.301638]
+		   "coordinates": [-122.301638, 47.607722]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2514,7 +2511,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.6803224, -122.3283008]
+		   "coordinates": [-122.3283008, 47.6803224]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2528,7 +2525,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.315184, -122.178442]
+		   "coordinates": [-122.178442, 47.315184]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2542,7 +2539,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.38406, -122.23531]
+		   "coordinates": [-122.23531, 47.38406]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2556,7 +2553,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.548219, -122.375616]
+		   "coordinates": [-122.375616, 47.548219]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2570,7 +2567,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.386773, -122.299821]
+		   "coordinates": [-122.299821, 47.386773]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2584,7 +2581,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.419941, -121.972918]
+		   "coordinates": [-121.972918, 47.419941]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2598,7 +2595,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.530273, -122.034602]
+		   "coordinates": [-122.034602, 47.530273]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2612,7 +2609,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.760387, -122.249449]
+		   "coordinates": [-122.249449, 47.760387]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2626,7 +2623,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.76016, -122.24913]
+		   "coordinates": [-122.24913, 47.76016]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2640,7 +2637,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.418185, -122.19676]
+		   "coordinates": [-122.19676, 47.418185]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2654,7 +2651,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.379795, -122.196093]
+		   "coordinates": [-122.196093, 47.379795]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2668,7 +2665,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.468201, -122.2311]
+		   "coordinates": [-122.2311, 47.468201]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2682,7 +2679,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.46788, -122.23022]
+		   "coordinates": [-122.23022, 47.46788]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2696,14 +2693,13 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.59858, -122.33144]
+		   "coordinates": [-122.33144, 47.59858]
 	   },
 	   "properties": {
 		   "county": "King",
            "name": "King Street Box",
            "locType": "DROP BOX",
-           "address": "Corner of 2nd Ave S. and S. King Street, Seattle, WA
-98104",
+           "address": "Corner of 2nd Ave S. and S. King Street, Seattle, WA 98104",
            "description": "(near the the Kingdome Deli)"
 	   }
    },
@@ -2711,7 +2707,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.729672, -122.176588]
+		   "coordinates": [-122.176588, 47.729672]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2725,7 +2721,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.677646, -122.206891]
+		   "coordinates": [-122.206891, 47.677646]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2739,7 +2735,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.720063, -122.297834]
+		   "coordinates": [-122.297834, 47.720063]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2753,7 +2749,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.753813, -122.277738]
+		   "coordinates": [-122.277738, 47.753813]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2767,7 +2763,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.6347516, -122.397849]
+		   "coordinates": [-122.397849, 47.6347516]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2781,7 +2777,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.682721, -122.260199]
+		   "coordinates": [-122.260199, 47.682721]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2795,7 +2791,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.589254, -122.228125]
+		   "coordinates": [-122.228125, 47.589254]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2809,14 +2805,13 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.62471903, -122.3553309]
+		   "coordinates": [-122.3553309, 47.62471903]
 	   },
 	   "properties": {
 		   "county": "King",
            "name": "Metropolitan Market Queen Anne",
            "locType": "DROP BOX",
-           "address": "Corner of 1st Ave N and Mercer Street, Seattle, WA
-98109",
+           "address": "Corner of 1st Ave N and Mercer Street, Seattle, WA 98109",
            "description": ""
 	   }
    },
@@ -2824,7 +2819,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.64110923, -122.3105374]
+		   "coordinates": [-122.3105374, 47.64110923]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2838,7 +2833,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.54576, -122.38734]
+		   "coordinates": [-122.38734, 47.54576]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2852,7 +2847,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.25068, -122.11093]
+		   "coordinates": [-122.11093, 47.25068]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2866,7 +2861,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.5384258, -122.1687127]
+		   "coordinates": [-122.1687127, 47.5384258]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2880,7 +2875,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.539313, -122.290171]
+		   "coordinates": [-122.290171, 47.539313]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2894,7 +2889,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.570539, -122.148679]
+		   "coordinates": [-122.148679, 47.570539]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2908,7 +2903,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.423995, -122.336956]
+		   "coordinates": [-122.336956, 47.423995]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2922,7 +2917,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.647, -122.14386]
+		   "coordinates": [-122.14386, 47.647]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2936,7 +2931,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.496583, -121.782654]
+		   "coordinates": [-121.782654, 47.496583]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2950,7 +2945,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.6981063, -122.3343388]
+		   "coordinates": [-122.3343388, 47.6981063]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2964,7 +2959,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.706216, -122.323055]
+		   "coordinates": [-122.323055, 47.706216]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -2978,14 +2973,13 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.67393693, -122.3541339]
+		   "coordinates": [-122.3541339, 47.67393693]
 	   },
 	   "properties": {
 		   "county": "King",
            "name": "Phinney Ridge",
            "locType": "DROP BOX",
-           "address": "Corner of N 62nd St and Phinney Ave N, Seattle, WA
-98103",
+           "address": "Corner of N 62nd St and Phinney Ave N, Seattle, WA 98103",
            "description": ""
 	   }
    },
@@ -2993,7 +2987,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.472475, -122.231602]
+		   "coordinates": [-122.231602, 47.472475]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3007,7 +3001,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.524889, -122.270284]
+		   "coordinates": [-122.270284, 47.524889]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3021,7 +3015,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.561541, -122.284799]
+		   "coordinates": [-122.284799, 47.561541]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3035,7 +3029,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.35739663, -121.9797469]
+		   "coordinates": [-121.9797469, 47.35739663]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3049,7 +3043,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.6790394, -122.1302301]
+		   "coordinates": [-122.1302301, 47.6790394]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3063,7 +3057,7 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.664578, -122.106688]
+		   "coordinates": [-122.106688, 47.664578]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3077,14 +3071,13 @@
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.68553608, -122.0332805]
+		   "coordinates": [-122.0332805, 47.68553608]
 	   },
 	   "properties": {
 		   "county": "King",
            "name": "Redmond Ridge Park & Ride",
            "locType": "DROP BOX",
-           "address": "Corner of NE Cedar Park Cres and Redmond Ridge
-Drive NE, Redmond, WA 98053",
+           "address": "Corner of NE Cedar Park Cres and Redmond Ridge Drive NE, Redmond, WA 98053",
            "description": ""
 	   }
    },
@@ -3092,7 +3085,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.385257, -122.239009]
+		   "coordinates": [-122.239009, 47.385257]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3106,7 +3099,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.4948518, -122.1753411]
+		   "coordinates": [-122.1753411, 47.4948518]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3120,7 +3113,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.48957358, -122.334435]
+		   "coordinates": [-122.334435, 47.48957358]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3134,7 +3127,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.688833, -122.37565]
+		   "coordinates": [-122.37565, 47.688833]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3148,7 +3141,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.3569486, -122.1671593]
+		   "coordinates": [-122.1671593, 47.3569486]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3162,7 +3155,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.343245, -122.30025]
+		   "coordinates": [-122.30025, 47.343245]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3176,7 +3169,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.6013149, -122.0361818]
+		   "coordinates": [-122.0361818, 47.6013149]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3190,7 +3183,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.617459, -122.321014]
+		   "coordinates": [-122.321014, 47.617459]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3204,7 +3197,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.6065, -122.33308]
+		   "coordinates": [-122.33308, 47.6065]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3218,7 +3211,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.60422, -122.32991]
+		   "coordinates": [-122.32991, 47.60422]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3232,7 +3225,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.650732, -122.361565]
+		   "coordinates": [-122.361565, 47.650732]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3246,7 +3239,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.74708155, -122.3582868]
+		   "coordinates": [-122.3582868, 47.74708155]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3260,7 +3253,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.7554178, -122.3250106]
+		   "coordinates": [-122.3250106, 47.7554178]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3274,7 +3267,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.767488, -122.346688]
+		   "coordinates": [-122.346688, 47.767488]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3288,7 +3281,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.70922, -121.361669]
+		   "coordinates": [-121.361669, 47.70922]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3302,7 +3295,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.490746, -122.238521]
+		   "coordinates": [-122.238521, 47.490746]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3316,7 +3309,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.5298964, -121.8724101]
+		   "coordinates": [-121.8724101, 47.5298964]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3330,7 +3323,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.621351, -122.337096]
+		   "coordinates": [-122.337096, 47.621351]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3344,7 +3337,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.526183, -122.322811]
+		   "coordinates": [-122.322811, 47.526183]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3358,7 +3351,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.58229, -122.03659]
+		   "coordinates": [-122.03659, 47.58229]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3372,7 +3365,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.5477292, -122.3538902]
+		   "coordinates": [-122.3538902, 47.5477292]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3386,7 +3379,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.35899995, -122.2980753]
+		   "coordinates": [-122.2980753, 47.35899995]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3400,7 +3393,7 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.511832, -122.352158]
+		   "coordinates": [-122.352158, 47.511832]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3414,14 +3407,13 @@ Drive NE, Redmond, WA 98053",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.371355, -122.02169]
+		   "coordinates": [-122.02169, 47.371355]
 	   },
 	   "properties": {
 		   "county": "King",
            "name": "Tahoma School District Building",
            "locType": "DROP BOX",
-           "address": "25720 Maple Valley-Black Diamond Rd SE, Maple
-Valley, WA 98038",
+           "address": "25720 Maple Valley-Black Diamond Rd SE, Maple Valley, WA 98038",
            "description": ""
 	   }
    },
@@ -3429,7 +3421,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.491522, -122.278194]
+		   "coordinates": [-122.278194, 47.491522]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3443,7 +3435,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.46870322, -122.2874459]
+		   "coordinates": [-122.2874459, 47.46870322]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3457,7 +3449,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.75998, -122.19056]
+		   "coordinates": [-122.19056, 47.75998]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3471,7 +3463,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.656771, -122.312653]
+		   "coordinates": [-122.312653, 47.656771]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3485,7 +3477,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.65489, -122.30541]
+		   "coordinates": [-122.30541, 47.65489]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3499,7 +3491,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.597051, -122.326481]
+		   "coordinates": [-122.326481, 47.597051]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3513,7 +3505,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.4431028, -122.2736096]
+		   "coordinates": [-122.2736096, 47.4431028]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3527,14 +3519,13 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.4507722, -122.4597488]
+		   "coordinates": [-122.4597488, 47.4507722]
 	   },
 	   "properties": {
 		   "county": "King",
            "name": "Vashon Library",
            "locType": "DROP BOX",
-           "address": "17210 Vashon Highway SW, Vashon Island, WA
-98070",
+           "address": "17210 Vashon Highway SW, Vashon Island, WA 98070",
            "description": ""
 	   }
    },
@@ -3542,7 +3533,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.646852, -122.333499]
+		   "coordinates": [-122.333499, 47.646852]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3556,7 +3547,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.296, -122.34385]
+		   "coordinates": [-122.34385, 47.296]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3570,7 +3561,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.75289, -122.162596]
+		   "coordinates": [-122.162596, 47.75289]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3584,7 +3575,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.751809, -122.081977]
+		   "coordinates": [-122.081977, 47.751809]
 	   },
 	   "properties": {
 		   "county": "King",
@@ -3598,14 +3589,13 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.63847051, -122.5219773]
+		   "coordinates": [-122.5219773, 47.63847051]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
            "name": "Bainbridge Island School District",
            "locType": "DROP BOX",
-           "address": "8489 Madison Ave North, Bainbridge Island, WA
-98110",
+           "address": "8489 Madison Ave North, Bainbridge Island, WA 98110",
            "description": ""
 	   }
    },
@@ -3613,7 +3603,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.595, -122.625]
+		   "coordinates": [-122.625, 47.595]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3627,7 +3617,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.567, -122.626]
+		   "coordinates": [-122.626, 47.567]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3641,7 +3631,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.49281909, -122.7666266]
+		   "coordinates": [-122.7666266, 47.49281909]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3655,7 +3645,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.4126, -122.628]
+		   "coordinates": [-122.628, 47.4126]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3669,7 +3659,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.909814, -122.5550636]
+		   "coordinates": [-122.5550636, 47.909814]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3683,7 +3673,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.751, -122.524]
+		   "coordinates": [-122.524, 47.751]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3697,7 +3687,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.7031, -122.624]
+		   "coordinates": [-122.624, 47.7031]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3711,7 +3701,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.7985, -122.503]
+		   "coordinates": [-122.503, 47.7985]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3725,7 +3715,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.5556, -122.545]
+		   "coordinates": [-122.545, 47.5556]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3739,7 +3729,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.568871, -122.631505]
+		   "coordinates": [-122.631505, 47.568871]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3753,7 +3743,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.569492, -122.630533]
+		   "coordinates": [-122.630533, 47.569492]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3767,7 +3757,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.6902, -122.704]
+		   "coordinates": [-122.704, 47.6902]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3781,7 +3771,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.562634, -122.650888]
+		   "coordinates": [-122.650888, 47.562634]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3795,7 +3785,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.8046, -122.54]
+		   "coordinates": [-122.54, 47.8046]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3809,7 +3799,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.7413, -122.638]
+		   "coordinates": [-122.638, 47.7413]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3823,7 +3813,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.421897, -122.541627]
+		   "coordinates": [-122.541627, 47.421897]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3837,7 +3827,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.851915, -122.569502]
+		   "coordinates": [-122.569502, 47.851915]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3851,7 +3841,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.5383, -122.638]
+		   "coordinates": [-122.638, 47.5383]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3865,7 +3855,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.7413, -122.638]
+		   "coordinates": [-122.638, 47.7413]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3879,7 +3869,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.5984, -122.82]
+		   "coordinates": [-122.82, 47.5984]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3893,7 +3883,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.6517816, -122.6951803]
+		   "coordinates": [-122.6951803, 47.6517816]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3907,7 +3897,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.668008, -122.6814732]
+		   "coordinates": [-122.6814732, 47.668008]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3921,14 +3911,13 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.4877, -122.666]
+		   "coordinates": [-122.666, 47.4877]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
            "name": "South Kitsap Fire Station 17",
            "locType": "DROP BOX",
-           "address": "7990 McCormick Woods Dr SW, Port Orchard, WA
-98367",
+           "address": "7990 McCormick Woods Dr SW, Port Orchard, WA 98367",
            "description": ""
 	   }
    },
@@ -3936,7 +3925,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.5312, -122.599]
+		   "coordinates": [-122.599, 47.5312]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3950,7 +3939,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.5379, -122.639]
+		   "coordinates": [-122.639, 47.5379]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3964,14 +3953,13 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.5118, -122.497]
+		   "coordinates": [-122.497, 47.5118]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
            "name": "Southworth - Ferry Terminal",
            "locType": "DROP BOX",
-           "address": "11677 SE Southworth Ferry Dr, Southworth, WA
-98366",
+           "address": "11677 SE Southworth Ferry Dr, Southworth, WA 98366",
            "description": "Enter terminal parking via Ridge Crest Way SE"
 	   }
    },
@@ -3979,7 +3967,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.7288, -122.559]
+		   "coordinates": [-122.559, 47.7288]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -3993,7 +3981,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.6036, -122.643]
+		   "coordinates": [-122.643, 47.6036]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -4007,7 +3995,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.554, -122.669]
+		   "coordinates": [-122.669, 47.554]
 	   },
 	   "properties": {
 		   "county": "Kitsap",
@@ -4021,7 +4009,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.003069, -120.536786]
+		   "coordinates": [-120.536786, 47.003069]
 	   },
 	   "properties": {
 		   "county": "Kittitas",
@@ -4035,7 +4023,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.002658, -120.537306]
+		   "coordinates": [-120.537306, 47.002658]
 	   },
 	   "properties": {
 		   "county": "Kittitas",
@@ -4049,7 +4037,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.9846, -120.418]
+		   "coordinates": [-120.418, 46.9846]
 	   },
 	   "properties": {
 		   "county": "Kittitas",
@@ -4063,7 +4051,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1953, -120.926]
+		   "coordinates": [-120.926, 47.1953]
 	   },
 	   "properties": {
 		   "county": "Kittitas",
@@ -4077,7 +4065,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.9965, -120.549]
+		   "coordinates": [-120.549, 46.9965]
 	   },
 	   "properties": {
 		   "county": "Kittitas",
@@ -4091,7 +4079,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.233753, -121.176343]
+		   "coordinates": [-121.176343, 47.233753]
 	   },
 	   "properties": {
 		   "county": "Kittitas",
@@ -4105,7 +4093,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.9965, -120.549]
+		   "coordinates": [-120.549, 46.9965]
 	   },
 	   "properties": {
 		   "county": "Kittitas",
@@ -4119,7 +4107,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.9965, -120.549]
+		   "coordinates": [-120.549, 46.9965]
 	   },
 	   "properties": {
 		   "county": "Kittitas",
@@ -4133,7 +4121,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.234461, -121.02202]
+		   "coordinates": [-121.02202, 47.234461]
 	   },
 	   "properties": {
 		   "county": "Kittitas",
@@ -4147,7 +4135,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.22195, -120.99214]
+		   "coordinates": [-120.99214, 47.22195]
 	   },
 	   "properties": {
 		   "county": "Kittitas",
@@ -4161,7 +4149,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1857, -120.949]
+		   "coordinates": [-120.949, 47.1857]
 	   },
 	   "properties": {
 		   "county": "Kittitas",
@@ -4175,14 +4163,13 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.0695, -120.674]
+		   "coordinates": [-120.674, 47.0695]
 	   },
 	   "properties": {
 		   "county": "Kittitas",
            "name": "Thorp Fire District No 1 - DROP BOX ONLY",
            "locType": "DROP BOX",
-           "address": "10700 Thorp Hwy N, Thorp, WA 98946, Thorp, WA
-98946",
+           "address": "10700 Thorp Hwy N, Thorp, WA 98946, Thorp, WA 98946",
            "description": "Located near the Fire District sign"
 	   }
    },
@@ -4190,7 +4177,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.193277, -120.926233]
+		   "coordinates": [-120.926233, 47.193277]
 	   },
 	   "properties": {
 		   "county": "Kittitas",
@@ -4204,14 +4191,13 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.8214, -120.823]
+		   "coordinates": [-120.823, 45.8214]
 	   },
 	   "properties": {
 		   "county": "Klickitat",
            "name": "Auditor's Office",
            "locType": "VOTING CENTER",
-           "address": "205 S. Columbus Ave. Rm 203, Goldendale, WA
-98620",
+           "address": "205 S. Columbus Ave. Rm 203, Goldendale, WA 98620",
            "description": "Office is open from 8:30 a.m. to 8 p.m. on Election Day. The Auditor's Office is located in Room 203 of the County Courthouse building. Enter the main doors, come up the stairs and turn left."
 	   }
    },
@@ -4219,7 +4205,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.9977, -120.3]
+		   "coordinates": [-120.3, 45.9977]
 	   },
 	   "properties": {
 		   "county": "Klickitat",
@@ -4233,7 +4219,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.7157, -121.467]
+		   "coordinates": [-121.467, 45.7157]
 	   },
 	   "properties": {
 		   "county": "Klickitat",
@@ -4247,7 +4233,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.7518332, -120.9052225]
+		   "coordinates": [-120.9052225, 45.7518332]
 	   },
 	   "properties": {
 		   "county": "Klickitat",
@@ -4261,7 +4247,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.6177, -121.177]
+		   "coordinates": [-121.177, 45.6177]
 	   },
 	   "properties": {
 		   "county": "Klickitat",
@@ -4275,7 +4261,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.0186, -121.29]
+		   "coordinates": [-121.29, 46.0186]
 	   },
 	   "properties": {
 		   "county": "Klickitat",
@@ -4289,7 +4275,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.82129, -120.82487]
+		   "coordinates": [-120.82487, 45.82129]
 	   },
 	   "properties": {
 		   "county": "Klickitat",
@@ -4303,7 +4289,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.81686, -121.152182]
+		   "coordinates": [-121.152182, 45.81686]
 	   },
 	   "properties": {
 		   "county": "Klickitat",
@@ -4317,7 +4303,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.6938, -121.285]
+		   "coordinates": [-121.285, 45.6938]
 	   },
 	   "properties": {
 		   "county": "Klickitat",
@@ -4331,7 +4317,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.7409, -120.219]
+		   "coordinates": [-120.219, 45.7409]
 	   },
 	   "properties": {
 		   "county": "Klickitat",
@@ -4345,7 +4331,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.9969, -121.529]
+		   "coordinates": [-121.529, 45.9969]
 	   },
 	   "properties": {
 		   "county": "Klickitat",
@@ -4359,7 +4345,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.7298, -121.481]
+		   "coordinates": [-121.481, 45.7298]
 	   },
 	   "properties": {
 		   "county": "Klickitat",
@@ -4373,7 +4359,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.6583, -120.966]
+		   "coordinates": [-120.966, 45.6583]
 	   },
 	   "properties": {
 		   "county": "Klickitat",
@@ -4387,7 +4373,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.71670303, -122.9602893]
+		   "coordinates": [-122.9602893, 46.71670303]
 	   },
 	   "properties": {
 		   "county": "Lewis",
@@ -4401,7 +4387,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.66247, -122.97097]
+		   "coordinates": [-122.97097, 46.66247]
 	   },
 	   "properties": {
 		   "county": "Lewis",
@@ -4415,7 +4401,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.661696, -122.969485]
+		   "coordinates": [-122.969485, 46.661696]
 	   },
 	   "properties": {
 		   "county": "Lewis",
@@ -4429,7 +4415,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.661766, -122.969472]
+		   "coordinates": [-122.969472, 46.661766]
 	   },
 	   "properties": {
 		   "county": "Lewis",
@@ -4443,7 +4429,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.717772, -122.18174]
+		   "coordinates": [-122.18174, 46.717772]
 	   },
 	   "properties": {
 		   "county": "Lewis",
@@ -4457,7 +4443,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.553724, -122.272769]
+		   "coordinates": [-122.272769, 46.553724]
 	   },
 	   "properties": {
 		   "county": "Lewis",
@@ -4471,7 +4457,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.528597, -122.482906]
+		   "coordinates": [-122.482906, 46.528597]
 	   },
 	   "properties": {
 		   "county": "Lewis",
@@ -4485,7 +4471,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.575229, -122.908049]
+		   "coordinates": [-122.908049, 46.575229]
 	   },
 	   "properties": {
 		   "county": "Lewis",
@@ -4499,7 +4485,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.581115, -122.719828]
+		   "coordinates": [-122.719828, 46.581115]
 	   },
 	   "properties": {
 		   "county": "Lewis",
@@ -4513,7 +4499,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.601784, -121.675739]
+		   "coordinates": [-121.675739, 46.601784]
 	   },
 	   "properties": {
 		   "county": "Lewis",
@@ -4527,7 +4513,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.576416, -123.295706]
+		   "coordinates": [-123.295706, 46.576416]
 	   },
 	   "properties": {
 		   "county": "Lewis",
@@ -4541,7 +4527,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.440058, -122.84537]
+		   "coordinates": [-122.84537, 46.440058]
 	   },
 	   "properties": {
 		   "county": "Lewis",
@@ -4555,7 +4541,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.6907, -122.959032]
+		   "coordinates": [-122.959032, 46.6907]
 	   },
 	   "properties": {
 		   "county": "Lewis",
@@ -4569,14 +4555,13 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.40210816, -122.95961]
+		   "coordinates": [-122.95961, 46.40210816]
 	   },
 	   "properties": {
 		   "county": "Lewis",
            "name": "Vader Drop Box",
            "locType": "DROP BOX",
-           "address": "State Hwy 506 between A & B Streets, Vader, WA
-98593",
+           "address": "State Hwy 506 between A & B Streets, Vader, WA 98593",
            "description": "The drive through drop box is located along the side of the City of Vader Public Works Building."
 	   }
    },
@@ -4584,7 +4569,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.489824, -122.939001]
+		   "coordinates": [-122.939001, 46.489824]
 	   },
 	   "properties": {
 		   "county": "Lewis",
@@ -4598,7 +4583,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.65549, -118.14798]
+		   "coordinates": [-118.14798, 47.65549]
 	   },
 	   "properties": {
 		   "county": "Lincoln",
@@ -4612,7 +4597,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.65549, -118.14798]
+		   "coordinates": [-118.14798, 47.65549]
 	   },
 	   "properties": {
 		   "county": "Lincoln",
@@ -4626,7 +4611,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.47932529, -118.2550627]
+		   "coordinates": [-118.2550627, 47.47932529]
 	   },
 	   "properties": {
 		   "county": "Lincoln",
@@ -4640,7 +4625,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.65523, -118.14745]
+		   "coordinates": [-118.14745, 47.65523]
 	   },
 	   "properties": {
 		   "county": "Lincoln",
@@ -4654,7 +4639,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.333358, -118.688987]
+		   "coordinates": [-118.688987, 47.333358]
 	   },
 	   "properties": {
 		   "county": "Lincoln",
@@ -4668,7 +4653,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.75897564, -118.7049502]
+		   "coordinates": [-118.7049502, 47.75897564]
 	   },
 	   "properties": {
 		   "county": "Lincoln",
@@ -4682,7 +4667,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.38478861, -122.828196]
+		   "coordinates": [-122.828196, 47.38478861]
 	   },
 	   "properties": {
 		   "county": "Mason",
@@ -4696,7 +4681,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.21603, -123.1052]
+		   "coordinates": [-123.1052, 47.21603]
 	   },
 	   "properties": {
 		   "county": "Mason",
@@ -4710,7 +4695,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.46027319, -122.8269879]
+		   "coordinates": [-122.8269879, 47.46027319]
 	   },
 	   "properties": {
 		   "county": "Mason",
@@ -4724,7 +4709,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.46027319, -122.8269879]
+		   "coordinates": [-122.8269879, 47.46027319]
 	   },
 	   "properties": {
 		   "county": "Mason",
@@ -4738,7 +4723,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.21579596, -123.1045426]
+		   "coordinates": [-123.1045426, 47.21579596]
 	   },
 	   "properties": {
 		   "county": "Mason",
@@ -4752,7 +4737,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2277959, -123.228635]
+		   "coordinates": [-123.228635, 47.2277959]
 	   },
 	   "properties": {
 		   "county": "Mason",
@@ -4766,7 +4751,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.328257, -122.836016]
+		   "coordinates": [-122.836016, 47.328257]
 	   },
 	   "properties": {
 		   "county": "Mason",
@@ -4780,7 +4765,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.200991, -123.092082]
+		   "coordinates": [-123.092082, 47.200991]
 	   },
 	   "properties": {
 		   "county": "Mason",
@@ -4794,7 +4779,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.406516, -123.142893]
+		   "coordinates": [-123.142893, 47.406516]
 	   },
 	   "properties": {
 		   "county": "Mason",
@@ -4808,7 +4793,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.127307, -123.093917]
+		   "coordinates": [-123.093917, 47.127307]
 	   },
 	   "properties": {
 		   "county": "Mason",
@@ -4822,7 +4807,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2001415, -123.432965]
+		   "coordinates": [-123.432965, 47.2001415]
 	   },
 	   "properties": {
 		   "county": "Mason",
@@ -4836,7 +4821,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.33818049, -123.1602271]
+		   "coordinates": [-123.1602271, 47.33818049]
 	   },
 	   "properties": {
 		   "county": "Mason",
@@ -4850,7 +4835,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.346816, -123.091772]
+		   "coordinates": [-123.091772, 47.346816]
 	   },
 	   "properties": {
 		   "county": "Mason",
@@ -4864,7 +4849,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.215868, -123.104791]
+		   "coordinates": [-123.104791, 47.215868]
 	   },
 	   "properties": {
 		   "county": "Mason",
@@ -4878,7 +4863,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2331782, -123.1181442]
+		   "coordinates": [-123.1181442, 47.2331782]
 	   },
 	   "properties": {
 		   "county": "Mason",
@@ -4892,7 +4877,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.09857, -119.7791023]
+		   "coordinates": [-119.7791023, 48.09857]
 	   },
 	   "properties": {
 		   "county": "Okanogan",
@@ -4906,7 +4891,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.96362, -118.98836]
+		   "coordinates": [-118.98836, 47.96362]
 	   },
 	   "properties": {
 		   "county": "Okanogan",
@@ -4920,7 +4905,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.13364, -118.97457]
+		   "coordinates": [-118.97457, 48.13364]
 	   },
 	   "properties": {
 		   "county": "Okanogan",
@@ -4934,7 +4919,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.3647, -119.581]
+		   "coordinates": [-119.581, 48.3647]
 	   },
 	   "properties": {
 		   "county": "Okanogan",
@@ -4948,7 +4933,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.36557, -119.58096]
+		   "coordinates": [-119.58096, 48.36557]
 	   },
 	   "properties": {
 		   "county": "Okanogan",
@@ -4962,7 +4947,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.38142, -119.53128]
+		   "coordinates": [-119.53128, 48.38142]
 	   },
 	   "properties": {
 		   "county": "Okanogan",
@@ -4976,7 +4961,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.4114, -119.52966]
+		   "coordinates": [-119.52966, 48.4114]
 	   },
 	   "properties": {
 		   "county": "Okanogan",
@@ -4990,7 +4975,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.93544, -119.43657]
+		   "coordinates": [-119.43657, 48.93544]
 	   },
 	   "properties": {
 		   "county": "Okanogan",
@@ -5004,7 +4989,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.05277, -119.90168]
+		   "coordinates": [-119.90168, 48.05277]
 	   },
 	   "properties": {
 		   "county": "Okanogan",
@@ -5018,7 +5003,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.50251, -119.50636]
+		   "coordinates": [-119.50636, 48.50251]
 	   },
 	   "properties": {
 		   "county": "Okanogan",
@@ -5032,7 +5017,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.70580303, -119.4379928]
+		   "coordinates": [-119.4379928, 48.70580303]
 	   },
 	   "properties": {
 		   "county": "Okanogan",
@@ -5046,7 +5031,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.36446, -120.12103]
+		   "coordinates": [-120.12103, 48.36446]
 	   },
 	   "properties": {
 		   "county": "Okanogan",
@@ -5060,7 +5045,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.471499, -120.180813]
+		   "coordinates": [-120.180813, 48.471499]
 	   },
 	   "properties": {
 		   "county": "Okanogan",
@@ -5074,7 +5059,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.632398, -123.955394]
+		   "coordinates": [-123.955394, 46.632398]
 	   },
 	   "properties": {
 		   "county": "Pacific",
@@ -5088,7 +5073,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.276949, -123.948697]
+		   "coordinates": [-123.948697, 46.276949]
 	   },
 	   "properties": {
 		   "county": "Pacific",
@@ -5102,7 +5087,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.30729, -124.03711]
+		   "coordinates": [-124.03711, 46.30729]
 	   },
 	   "properties": {
 		   "county": "Pacific",
@@ -5116,7 +5101,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.56023405, -123.5533324]
+		   "coordinates": [-123.5533324, 46.56023405]
 	   },
 	   "properties": {
 		   "county": "Pacific",
@@ -5130,7 +5115,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.3546, -124.031]
+		   "coordinates": [-124.031, 46.3546]
 	   },
 	   "properties": {
 		   "county": "Pacific",
@@ -5144,7 +5129,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.623191, -123.649281]
+		   "coordinates": [-123.649281, 46.623191]
 	   },
 	   "properties": {
 		   "county": "Pacific",
@@ -5158,7 +5143,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.376855, -123.798695]
+		   "coordinates": [-123.798695, 46.376855]
 	   },
 	   "properties": {
 		   "county": "Pacific",
@@ -5172,7 +5157,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.45848, -124.052005]
+		   "coordinates": [-124.052005, 46.45848]
 	   },
 	   "properties": {
 		   "county": "Pacific",
@@ -5186,7 +5171,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.6625, -123.81]
+		   "coordinates": [-123.81, 46.6625]
 	   },
 	   "properties": {
 		   "county": "Pacific",
@@ -5200,7 +5185,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.6621, -123.81]
+		   "coordinates": [-123.81, 46.6621]
 	   },
 	   "properties": {
 		   "county": "Pacific",
@@ -5214,7 +5199,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.6857, -123.734]
+		   "coordinates": [-123.734, 46.6857]
 	   },
 	   "properties": {
 		   "county": "Pacific",
@@ -5228,7 +5213,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.721337, -124.015517]
+		   "coordinates": [-124.015517, 46.721337]
 	   },
 	   "properties": {
 		   "county": "Pacific",
@@ -5242,7 +5227,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.34402, -117.272874]
+		   "coordinates": [-117.272874, 48.34402]
 	   },
 	   "properties": {
 		   "county": "Pend Oreille",
@@ -5256,7 +5241,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.33651548, -117.294583]
+		   "coordinates": [-117.294583, 48.33651548]
 	   },
 	   "properties": {
 		   "county": "Pend Oreille",
@@ -5270,7 +5255,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.7411, -117.419]
+		   "coordinates": [-117.419, 48.7411]
 	   },
 	   "properties": {
 		   "county": "Pend Oreille",
@@ -5284,7 +5269,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.86243867, -117.3709213]
+		   "coordinates": [-117.3709213, 48.86243867]
 	   },
 	   "properties": {
 		   "county": "Pend Oreille",
@@ -5298,7 +5283,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.848544, -117.391965]
+		   "coordinates": [-117.391965, 48.848544]
 	   },
 	   "properties": {
 		   "county": "Pend Oreille",
@@ -5312,7 +5297,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.1781, -117.047]
+		   "coordinates": [-117.047, 48.1781]
 	   },
 	   "properties": {
 		   "county": "Pend Oreille",
@@ -5326,7 +5311,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.1781, -117.047]
+		   "coordinates": [-117.047, 48.1781]
 	   },
 	   "properties": {
 		   "county": "Pend Oreille",
@@ -5340,7 +5325,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.17666839, -117.3017674]
+		   "coordinates": [-117.3017674, 48.17666839]
 	   },
 	   "properties": {
 		   "county": "Pend Oreille",
@@ -5354,7 +5339,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1925437, -122.4113141]
+		   "coordinates": [-122.4113141, 47.1925437]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5368,7 +5353,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.177142, -122.680123]
+		   "coordinates": [-122.680123, 47.177142]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5382,7 +5367,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.760301, -122.039969]
+		   "coordinates": [-122.039969, 46.760301]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5396,7 +5381,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.8888342, -122.3018157]
+		   "coordinates": [-122.3018157, 46.8888342]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5410,7 +5395,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.980114, -122.324947]
+		   "coordinates": [-122.324947, 46.980114]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5424,14 +5409,13 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.173792, -122.1858205]
+		   "coordinates": [-122.1858205, 47.173792]
 	   },
 	   "properties": {
 		   "county": "Pierce",
            "name": "Bonney Lake Park & Ride",
            "locType": "DROP BOX",
-           "address": "184th Ave E & Sky Island Dr E, Bonney Lake, WA
-98391",
+           "address": "184th Ave E & Sky Island Dr E, Bonney Lake, WA 98391",
            "description": "Located near the disabled parking."
 	   }
    },
@@ -5439,14 +5423,13 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1778817, -122.1834424]
+		   "coordinates": [-122.1834424, 47.1778817]
 	   },
 	   "properties": {
 		   "county": "Pierce",
            "name": "Bonney Lake Public Safety Building",
            "locType": "DROP BOX",
-           "address": "18409 Veterans Memorial Dr E, Bonney Lake, WA
-98391",
+           "address": "18409 Veterans Memorial Dr E, Bonney Lake, WA 98391",
            "description": "Stand-alone box in the parking lot to the west of the Bonney Lake Public Safety Building."
 	   }
    },
@@ -5454,7 +5437,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1625403, -122.0295627]
+		   "coordinates": [-122.0295627, 47.1625403]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5468,7 +5451,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.079441, -122.0530022]
+		   "coordinates": [-122.0530022, 47.079441]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5482,7 +5465,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.0952888, -122.2002887]
+		   "coordinates": [-122.2002887, 47.0952888]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5496,7 +5479,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.0859527, -122.2961878]
+		   "coordinates": [-122.2961878, 47.0859527]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5510,7 +5493,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2163716, -122.4054415]
+		   "coordinates": [-122.4054415, 47.2163716]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5524,7 +5507,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.22682, -122.13829]
+		   "coordinates": [-122.13829, 47.22682]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5538,7 +5521,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.0913929, -122.6425265]
+		   "coordinates": [-122.6425265, 47.0913929]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5552,7 +5535,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.8671517, -122.2682338]
+		   "coordinates": [-122.2682338, 46.8671517]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5566,7 +5549,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2363815, -122.2912942]
+		   "coordinates": [-122.2912942, 47.2363815]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5580,7 +5563,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.7660186, -122.1934644]
+		   "coordinates": [-122.1934644, 46.7660186]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5594,7 +5577,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.237005, -122.356159]
+		   "coordinates": [-122.356159, 47.237005]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5608,7 +5591,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2322518, -122.5057318]
+		   "coordinates": [-122.5057318, 47.2322518]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5622,7 +5605,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.3226717, -122.5854743]
+		   "coordinates": [-122.5854743, 47.3226717]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5636,7 +5619,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2990905, -122.5805332]
+		   "coordinates": [-122.5805332, 47.2990905]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5650,7 +5633,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.35589822, -122.6017049]
+		   "coordinates": [-122.6017049, 47.35589822]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5664,7 +5647,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.0527601, -122.3079155]
+		   "coordinates": [-122.3079155, 47.0527601]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5678,7 +5661,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2536702, -122.4536373]
+		   "coordinates": [-122.4536373, 47.2536702]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5692,7 +5675,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2773824, -122.7665727]
+		   "coordinates": [-122.7665727, 47.2773824]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5706,7 +5689,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2701533, -122.5081427]
+		   "coordinates": [-122.5081427, 47.2701533]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5720,7 +5703,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.339685, -122.7456068]
+		   "coordinates": [-122.7456068, 47.339685]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5734,7 +5717,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.3875865, -122.6610683]
+		   "coordinates": [-122.6610683, 47.3875865]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5748,7 +5731,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.253151, -122.216624]
+		   "coordinates": [-122.216624, 47.253151]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5762,7 +5745,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.161171, -122.515893]
+		   "coordinates": [-122.515893, 47.161171]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5776,7 +5759,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2494357, -122.3209814]
+		   "coordinates": [-122.3209814, 47.2494357]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5790,7 +5773,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.3003345, -122.4062578]
+		   "coordinates": [-122.4062578, 47.3003345]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5804,7 +5787,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2536366, -122.6211535]
+		   "coordinates": [-122.6211535, 47.2536366]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5818,7 +5801,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.229054, -122.470279]
+		   "coordinates": [-122.470279, 47.229054]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5832,7 +5815,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1322294, -122.4354472]
+		   "coordinates": [-122.4354472, 47.1322294]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5846,7 +5829,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.15850332, -122.2732098]
+		   "coordinates": [-122.2732098, 47.15850332]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5860,7 +5843,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2284747, -122.4664743]
+		   "coordinates": [-122.4664743, 47.2284747]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5874,7 +5857,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.228687, -122.469681]
+		   "coordinates": [-122.469681, 47.228687]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5888,7 +5871,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.226095, -122.435331]
+		   "coordinates": [-122.435331, 47.226095]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5902,7 +5885,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.3892252, -122.6256871]
+		   "coordinates": [-122.6256871, 47.3892252]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5916,7 +5899,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1892693, -122.2958561]
+		   "coordinates": [-122.2958561, 47.1892693]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5930,7 +5913,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.002837, -122.5432021]
+		   "coordinates": [-122.5432021, 47.002837]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5944,7 +5927,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.0827979, -122.4345013]
+		   "coordinates": [-122.4345013, 47.0827979]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5958,7 +5941,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2978222, -122.5136451]
+		   "coordinates": [-122.5136451, 47.2978222]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5972,7 +5955,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.154683, -122.2562631]
+		   "coordinates": [-122.2562631, 47.154683]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -5986,7 +5969,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1160327, -122.294333]
+		   "coordinates": [-122.294333, 47.1160327]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -6000,7 +5983,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1606356, -122.3055649]
+		   "coordinates": [-122.3055649, 47.1606356]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -6014,7 +5997,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.98841, -122.442784]
+		   "coordinates": [-122.442784, 46.98841]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -6028,7 +6011,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1396063, -122.094076]
+		   "coordinates": [-122.094076, 47.1396063]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -6042,7 +6025,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.12119, -122.43938]
+		   "coordinates": [-122.43938, 47.12119]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -6056,7 +6039,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.12249368, -122.4382685]
+		   "coordinates": [-122.4382685, 47.12249368]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -6070,7 +6053,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.197822, -122.489617]
+		   "coordinates": [-122.489617, 47.197822]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -6084,7 +6067,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1764919, -122.5788217]
+		   "coordinates": [-122.5788217, 47.1764919]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -6098,7 +6081,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1549798, -122.3604945]
+		   "coordinates": [-122.3604945, 47.1549798]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -6112,7 +6095,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.204926, -122.244065]
+		   "coordinates": [-122.244065, 47.204926]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -6126,7 +6109,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.243448, -122.5221]
+		   "coordinates": [-122.5221, 47.243448]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -6140,7 +6123,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1235056, -122.5540998]
+		   "coordinates": [-122.5540998, 47.1235056]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -6154,7 +6137,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2448444, -122.4368417]
+		   "coordinates": [-122.4368417, 47.2448444]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -6168,7 +6151,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1922285, -122.4554219]
+		   "coordinates": [-122.4554219, 47.1922285]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -6182,7 +6165,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.2250723, -122.5352443]
+		   "coordinates": [-122.5352443, 47.2250723]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -6196,7 +6179,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.270973, -122.4866537]
+		   "coordinates": [-122.4866537, 47.270973]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -6210,7 +6193,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1041425, -122.0459708]
+		   "coordinates": [-122.0459708, 47.1041425]
 	   },
 	   "properties": {
 		   "county": "Pierce",
@@ -6224,7 +6207,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.53544, -123.01932]
+		   "coordinates": [-123.01932, 48.53544]
 	   },
 	   "properties": {
 		   "county": "San Juan",
@@ -6238,7 +6221,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.52175, -122.91033]
+		   "coordinates": [-122.91033, 48.52175]
 	   },
 	   "properties": {
 		   "county": "San Juan",
@@ -6252,7 +6235,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.702337, -122.90681]
+		   "coordinates": [-122.90681, 48.702337]
 	   },
 	   "properties": {
 		   "county": "San Juan",
@@ -6266,7 +6249,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.535721, -123.019116]
+		   "coordinates": [-123.019116, 48.535721]
 	   },
 	   "properties": {
 		   "county": "San Juan",
@@ -6280,7 +6263,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.51473, -122.61654]
+		   "coordinates": [-122.61654, 48.51473]
 	   },
 	   "properties": {
 		   "county": "Skagit",
@@ -6294,7 +6277,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.4955, -122.685]
+		   "coordinates": [-122.685, 48.4955]
 	   },
 	   "properties": {
 		   "county": "Skagit",
@@ -6308,7 +6291,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.56261, -122.43741]
+		   "coordinates": [-122.43741, 48.56261]
 	   },
 	   "properties": {
 		   "county": "Skagit",
@@ -6322,7 +6305,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.4755, -122.323]
+		   "coordinates": [-122.323, 48.4755]
 	   },
 	   "properties": {
 		   "county": "Skagit",
@@ -6336,7 +6319,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.45809574, -122.2339331]
+		   "coordinates": [-122.2339331, 48.45809574]
 	   },
 	   "properties": {
 		   "county": "Skagit",
@@ -6350,7 +6333,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.5389, -121.75]
+		   "coordinates": [-121.75, 48.5389]
 	   },
 	   "properties": {
 		   "county": "Skagit",
@@ -6364,7 +6347,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.34061, -122.3467]
+		   "coordinates": [-122.3467, 48.34061]
 	   },
 	   "properties": {
 		   "county": "Skagit",
@@ -6378,7 +6361,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.53097, -122.00533]
+		   "coordinates": [-122.00533, 48.53097]
 	   },
 	   "properties": {
 		   "county": "Skagit",
@@ -6392,7 +6375,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.3922, -122.49]
+		   "coordinates": [-122.49, 48.3922]
 	   },
 	   "properties": {
 		   "county": "Skagit",
@@ -6406,7 +6389,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.43718, -122.32592]
+		   "coordinates": [-122.32592, 48.43718]
 	   },
 	   "properties": {
 		   "county": "Skagit",
@@ -6420,7 +6403,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.4182, -122.337]
+		   "coordinates": [-122.337, 48.4182]
 	   },
 	   "properties": {
 		   "county": "Skagit",
@@ -6434,7 +6417,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.3198, -121.5537]
+		   "coordinates": [-121.5537, 48.3198]
 	   },
 	   "properties": {
 		   "county": "Skagit",
@@ -6448,7 +6431,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.5045, -122.24]
+		   "coordinates": [-122.24, 48.5045]
 	   },
 	   "properties": {
 		   "county": "Skagit",
@@ -6462,7 +6445,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.4179, -122.338]
+		   "coordinates": [-122.338, 48.4179]
 	   },
 	   "properties": {
 		   "county": "Skagit",
@@ -6476,7 +6459,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.393, -122.501]
+		   "coordinates": [-122.501, 48.393]
 	   },
 	   "properties": {
 		   "county": "Skagit",
@@ -6490,7 +6473,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.6097, -122.234]
+		   "coordinates": [-122.234, 45.6097]
 	   },
 	   "properties": {
 		   "county": "Skamania",
@@ -6504,7 +6487,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.7437, -121.822]
+		   "coordinates": [-121.822, 45.7437]
 	   },
 	   "properties": {
 		   "county": "Skamania",
@@ -6518,7 +6501,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.6384, -121.976]
+		   "coordinates": [-121.976, 45.6384]
 	   },
 	   "properties": {
 		   "county": "Skamania",
@@ -6532,7 +6515,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.6949, -121.884]
+		   "coordinates": [-121.884, 45.6949]
 	   },
 	   "properties": {
 		   "county": "Skamania",
@@ -6546,7 +6529,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.6952, -121.882]
+		   "coordinates": [-121.882, 45.6952]
 	   },
 	   "properties": {
 		   "county": "Skamania",
@@ -6560,7 +6543,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.8072, -121.914]
+		   "coordinates": [-121.914, 45.8072]
 	   },
 	   "properties": {
 		   "county": "Skamania",
@@ -6574,7 +6557,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [45.738, -121.538]
+		   "coordinates": [-121.538, 45.738]
 	   },
 	   "properties": {
 		   "county": "Skamania",
@@ -6588,7 +6571,7 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.193361, -122.118703]
+		   "coordinates": [-122.118703, 48.193361]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6602,14 +6585,13 @@ Valley, WA 98038",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.977008, -122.205374]
+		   "coordinates": [-122.205374, 47.977008]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
            "name": "Auditor Office Drop Box",
            "locType": "DROP BOX",
-           "address": "3000 Rockefeller Ave, Admin West -1st Floor, Everett,
-WA 98201",
+           "address": "3000 Rockefeller Ave, Admin West -1st Floor, Everett, WA 98201",
            "description": "Wall Box located on first floor of Admin West, left of the Auditor's Office entrance. Box closes pro"
 	   }
    },
@@ -6617,7 +6599,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.790512, -122.215324]
+		   "coordinates": [-122.215324, 47.790512]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6631,7 +6613,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.792427, -122.271982]
+		   "coordinates": [-122.271982, 47.792427]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6645,14 +6627,13 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.977008, -122.205374]
+		   "coordinates": [-122.205374, 47.977008]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
            "name": "County Elections Office",
            "locType": "VOTING CENTER",
-           "address": "3000 Rockefeller Ave, Admin West -1st Floor, Everett,
-WA 98201",
+           "address": "3000 Rockefeller Ave, Admin West -1st Floor, Everett, WA 98201",
            "description": "Accessible Voting Location, Voter Registration and Replacement Ballot Pick-up."
 	   }
    },
@@ -6660,7 +6641,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.254431, -121.604079]
+		   "coordinates": [-121.604079, 48.254431]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6674,7 +6655,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.810291, -122.37255]
+		   "coordinates": [-122.37255, 47.810291]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6688,7 +6669,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.977816, -122.205784]
+		   "coordinates": [-122.205784, 47.977816]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6702,7 +6683,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.912059, -122.237915]
+		   "coordinates": [-122.237915, 47.912059]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6716,7 +6697,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.881494, -122.222966]
+		   "coordinates": [-122.222966, 47.881494]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6730,7 +6711,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.004153, -122.196944]
+		   "coordinates": [-122.196944, 48.004153]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6744,7 +6725,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.910344, -122.2162]
+		   "coordinates": [-122.2162, 47.910344]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6758,7 +6739,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.865596, -121.989673]
+		   "coordinates": [-121.989673, 47.865596]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6772,7 +6753,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.855683, -121.696836]
+		   "coordinates": [-121.696836, 47.855683]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6786,7 +6767,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.082689, -121.959405]
+		   "coordinates": [-121.959405, 48.082689]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6800,7 +6781,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.82033, -121.553849]
+		   "coordinates": [-121.553849, 47.82033]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6814,7 +6795,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.013182, -122.064873]
+		   "coordinates": [-122.064873, 48.013182]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6828,7 +6809,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.852855, -122.257972]
+		   "coordinates": [-122.257972, 47.852855]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6842,7 +6823,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.824966, -122.293515]
+		   "coordinates": [-122.293515, 47.824966]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6856,7 +6837,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.814782, -122.326054]
+		   "coordinates": [-122.326054, 47.814782]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6870,7 +6851,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.821926, -122.319219]
+		   "coordinates": [-122.319219, 47.821926]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6884,7 +6865,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.055226, -122.184131]
+		   "coordinates": [-122.184131, 48.055226]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6898,7 +6879,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.06409, -122.14304]
+		   "coordinates": [-122.14304, 48.06409]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6912,7 +6893,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.149104, -122.207655]
+		   "coordinates": [-122.207655, 48.149104]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6926,7 +6907,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.099031, -122.174581]
+		   "coordinates": [-122.174581, 48.099031]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6940,7 +6921,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.148422, -122.185585]
+		   "coordinates": [-122.185585, 48.148422]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6954,7 +6935,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.853367, -122.219592]
+		   "coordinates": [-122.219592, 47.853367]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6968,7 +6949,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.848863, -121.983813]
+		   "coordinates": [-121.983813, 47.848863]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6982,7 +6963,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.88141083, -121.9382481]
+		   "coordinates": [-121.9382481, 47.88141083]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -6996,7 +6977,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.787524, -122.31207]
+		   "coordinates": [-122.31207, 47.787524]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -7010,7 +6991,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.905683, -122.29663]
+		   "coordinates": [-122.29663, 47.905683]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -7024,7 +7005,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.202401, -122.256268]
+		   "coordinates": [-122.256268, 48.202401]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -7038,7 +7019,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.1514, -122.186907]
+		   "coordinates": [-122.186907, 48.1514]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -7052,7 +7033,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.968439, -122.066625]
+		   "coordinates": [-122.066625, 47.968439]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -7066,7 +7047,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.866382, -122.133756]
+		   "coordinates": [-122.133756, 47.866382]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -7080,7 +7061,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.91555, -122.088141]
+		   "coordinates": [-122.088141, 47.91555]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -7094,7 +7075,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.804763, -122.101476]
+		   "coordinates": [-122.101476, 47.804763]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -7108,7 +7089,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.977116, -122.203667]
+		   "coordinates": [-122.203667, 47.977116]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -7122,7 +7103,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.242726, -122.362958]
+		   "coordinates": [-122.362958, 48.242726]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -7136,7 +7117,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.868397, -121.740545]
+		   "coordinates": [-121.740545, 47.868397]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -7150,7 +7131,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.862399, -121.817341]
+		   "coordinates": [-121.817341, 47.862399]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -7164,7 +7145,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.055471, -122.273115]
+		   "coordinates": [-122.273115, 48.055471]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -7178,7 +7159,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.782294, -122.158451]
+		   "coordinates": [-122.158451, 47.782294]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -7192,7 +7173,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.781813, -122.384859]
+		   "coordinates": [-122.384859, 47.781813]
 	   },
 	   "properties": {
 		   "county": "Snohomish",
@@ -7206,7 +7187,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.644468, -117.592912]
+		   "coordinates": [-117.592912, 47.644468]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7220,7 +7201,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.69656, -117.282002]
+		   "coordinates": [-117.282002, 47.69656]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7234,7 +7215,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.679648, -117.222963]
+		   "coordinates": [-117.222963, 47.679648]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7248,7 +7229,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.659196, -117.425074]
+		   "coordinates": [-117.425074, 47.659196]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7262,7 +7243,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.488684, -117.574113]
+		   "coordinates": [-117.574113, 47.488684]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7276,7 +7257,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.951818, -117.461156]
+		   "coordinates": [-117.461156, 47.951818]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7290,7 +7271,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.667128, -117.427884]
+		   "coordinates": [-117.427884, 47.667128]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7304,7 +7285,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.66646, -117.42803]
+		   "coordinates": [-117.42803, 47.66646]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7318,7 +7299,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.66635, -117.4281]
+		   "coordinates": [-117.4281, 47.66635]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7332,7 +7313,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.385457, -117.170132]
+		   "coordinates": [-117.170132, 47.385457]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7346,7 +7327,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.695498, -117.373189]
+		   "coordinates": [-117.373189, 47.695498]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7360,7 +7341,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.740387, -117.482869]
+		   "coordinates": [-117.482869, 47.740387]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7374,7 +7355,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.279504, -117.155236]
+		   "coordinates": [-117.155236, 47.279504]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7388,7 +7369,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.671834, -117.094604]
+		   "coordinates": [-117.094604, 47.671834]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7402,7 +7383,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.652082, -117.385158]
+		   "coordinates": [-117.385158, 47.652082]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7416,7 +7397,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.571366, -117.678796]
+		   "coordinates": [-117.678796, 47.571366]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7430,7 +7411,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.685064, -117.282205]
+		   "coordinates": [-117.282205, 47.685064]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7444,7 +7425,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.599737, -117.368658]
+		   "coordinates": [-117.368658, 47.599737]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7458,7 +7439,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.59958, -117.369372]
+		   "coordinates": [-117.369372, 47.59958]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7472,7 +7453,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.750429, -117.409032]
+		   "coordinates": [-117.409032, 47.750429]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7486,7 +7467,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.75058, -117.408965]
+		   "coordinates": [-117.408965, 47.75058]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7500,7 +7481,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.699906, -117.105654]
+		   "coordinates": [-117.105654, 47.699906]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7514,7 +7495,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.452394, -117.132671]
+		   "coordinates": [-117.132671, 47.452394]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7528,7 +7509,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.7005, -117.442]
+		   "coordinates": [-117.442, 47.7005]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7542,7 +7523,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.623791, -117.390485]
+		   "coordinates": [-117.390485, 47.623791]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7556,7 +7537,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.429008, -117.380197]
+		   "coordinates": [-117.380197, 47.429008]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7570,7 +7551,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.664535, -117.428966]
+		   "coordinates": [-117.428966, 47.664535]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7584,7 +7565,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.66231404, -117.3424907]
+		   "coordinates": [-117.3424907, 47.66231404]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7598,7 +7579,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.679884, -117.224706]
+		   "coordinates": [-117.224706, 47.679884]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7612,7 +7593,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.657855, -117.268816]
+		   "coordinates": [-117.268816, 47.657855]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7626,7 +7607,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.657813, -117.268654]
+		   "coordinates": [-117.268654, 47.657813]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7640,7 +7621,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.657568, -117.422245]
+		   "coordinates": [-117.422245, 47.657568]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7654,7 +7635,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.656838, -117.368057]
+		   "coordinates": [-117.368057, 47.656838]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7668,7 +7649,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.343272, -117.227634]
+		   "coordinates": [-117.227634, 47.343272]
 	   },
 	   "properties": {
 		   "county": "Spokane",
@@ -7682,7 +7663,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.27802798, -117.7133279]
+		   "coordinates": [-117.7133279, 48.27802798]
 	   },
 	   "properties": {
 		   "county": "Stevens",
@@ -7696,7 +7677,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.0601, -117.627]
+		   "coordinates": [-117.627, 48.0601]
 	   },
 	   "properties": {
 		   "county": "Stevens",
@@ -7710,7 +7691,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.815, -117.574]
+		   "coordinates": [-117.574, 47.815]
 	   },
 	   "properties": {
 		   "county": "Stevens",
@@ -7724,7 +7705,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.99464851, -117.5527116]
+		   "coordinates": [-117.5527116, 47.99464851]
 	   },
 	   "properties": {
 		   "county": "Stevens",
@@ -7738,7 +7719,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.17743542, -117.726481]
+		   "coordinates": [-117.726481, 48.17743542]
 	   },
 	   "properties": {
 		   "county": "Stevens",
@@ -7752,7 +7733,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.35807049, -117.837677]
+		   "coordinates": [-117.837677, 48.35807049]
 	   },
 	   "properties": {
 		   "county": "Stevens",
@@ -7766,7 +7747,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.61028, -118.0619]
+		   "coordinates": [-118.0619, 48.61028]
 	   },
 	   "properties": {
 		   "county": "Stevens",
@@ -7780,7 +7761,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.66310448, -118.065291]
+		   "coordinates": [-118.065291, 48.66310448]
 	   },
 	   "properties": {
 		   "county": "Stevens",
@@ -7794,7 +7775,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.91697901, -117.7818818]
+		   "coordinates": [-117.7818818, 48.91697901]
 	   },
 	   "properties": {
 		   "county": "Stevens",
@@ -7808,7 +7789,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.8885341, -117.9908225]
+		   "coordinates": [-117.9908225, 47.8885341]
 	   },
 	   "properties": {
 		   "county": "Stevens",
@@ -7822,7 +7803,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.05710274, -117.7444636]
+		   "coordinates": [-117.7444636, 48.05710274]
 	   },
 	   "properties": {
 		   "county": "Stevens",
@@ -7836,7 +7817,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.5432, -117.904]
+		   "coordinates": [-117.904, 48.5432]
 	   },
 	   "properties": {
 		   "county": "Stevens",
@@ -7850,7 +7831,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.5432, -117.904]
+		   "coordinates": [-117.904, 48.5432]
 	   },
 	   "properties": {
 		   "county": "Stevens",
@@ -7864,7 +7845,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.045821, -122.889649]
+		   "coordinates": [-122.889649, 47.045821]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -7878,7 +7859,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.799436, -122.86853]
+		   "coordinates": [-122.86853, 46.799436]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -7892,7 +7873,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.015789, -122.880453]
+		   "coordinates": [-122.880453, 47.015789]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -7906,7 +7887,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.047012, -122.761059]
+		   "coordinates": [-122.761059, 47.047012]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -7920,7 +7901,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.087706, -122.75656]
+		   "coordinates": [-122.75656, 47.087706]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -7934,7 +7915,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.045218, -122.920998]
+		   "coordinates": [-122.920998, 47.045218]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -7948,7 +7929,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.798731, -123.01235]
+		   "coordinates": [-123.01235, 46.798731]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -7962,7 +7943,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.085354, -123.015839]
+		   "coordinates": [-123.015839, 47.085354]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -7976,7 +7957,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.035157, -122.939868]
+		   "coordinates": [-122.939868, 47.035157]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -7990,7 +7971,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.044818, -122.821973]
+		   "coordinates": [-122.821973, 47.044818]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8004,7 +7985,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.035163, -122.807703]
+		   "coordinates": [-122.807703, 47.035163]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8018,7 +7999,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.851194, -122.488439]
+		   "coordinates": [-122.488439, 46.851194]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8032,7 +8013,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.930731, -122.991384]
+		   "coordinates": [-122.991384, 46.930731]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8046,7 +8027,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.050385, -122.809393]
+		   "coordinates": [-122.809393, 47.050385]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8060,7 +8041,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.994238, -122.986245]
+		   "coordinates": [-122.986245, 46.994238]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8074,7 +8055,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.003115, -122.669943]
+		   "coordinates": [-122.669943, 47.003115]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8088,7 +8069,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.045254, -122.895249]
+		   "coordinates": [-122.895249, 47.045254]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8102,7 +8083,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.888738, -122.690194]
+		   "coordinates": [-122.690194, 46.888738]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8116,7 +8097,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.820217, -123.096629]
+		   "coordinates": [-123.096629, 46.820217]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8130,7 +8111,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.08249, -122.845751]
+		   "coordinates": [-122.845751, 47.08249]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8144,7 +8125,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.105168, -122.881597]
+		   "coordinates": [-122.881597, 47.105168]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8158,7 +8139,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.024778, -122.929125]
+		   "coordinates": [-122.929125, 47.024778]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8172,7 +8153,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.861482, -122.846952]
+		   "coordinates": [-122.846952, 46.861482]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8186,7 +8167,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.072173, -122.977026]
+		   "coordinates": [-122.977026, 47.072173]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8200,7 +8181,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.073641, -122.974498]
+		   "coordinates": [-122.974498, 47.073641]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8214,7 +8195,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.04318162, -122.8585362]
+		   "coordinates": [-122.8585362, 47.04318162]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8228,7 +8209,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.04344, -122.858355]
+		   "coordinates": [-122.858355, 47.04344]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8242,7 +8223,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.021519, -122.944532]
+		   "coordinates": [-122.944532, 47.021519]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8256,7 +8237,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.029973, -122.912656]
+		   "coordinates": [-122.912656, 47.029973]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8270,7 +8251,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.007031, -122.911882]
+		   "coordinates": [-122.911882, 47.007031]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8284,7 +8265,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.984687, -122.913039]
+		   "coordinates": [-122.913039, 46.984687]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8298,7 +8279,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.997623, -122.830286]
+		   "coordinates": [-122.830286, 46.997623]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8312,7 +8293,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.942227, -122.605555]
+		   "coordinates": [-122.605555, 46.942227]
 	   },
 	   "properties": {
 		   "county": "Thurston",
@@ -8326,7 +8307,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.335775, -123.640033]
+		   "coordinates": [-123.640033, 46.335775]
 	   },
 	   "properties": {
 		   "county": "Wahkiakum",
@@ -8340,7 +8321,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.269867, -123.454739]
+		   "coordinates": [-123.454739, 46.269867]
 	   },
 	   "properties": {
 		   "county": "Wahkiakum",
@@ -8354,7 +8335,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.2029, -123.384]
+		   "coordinates": [-123.384, 46.2029]
 	   },
 	   "properties": {
 		   "county": "Wahkiakum",
@@ -8368,7 +8349,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.2029, -123.384]
+		   "coordinates": [-123.384, 46.2029]
 	   },
 	   "properties": {
 		   "county": "Wahkiakum",
@@ -8382,7 +8363,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.20075, -119.01169]
+		   "coordinates": [-119.01169, 46.20075]
 	   },
 	   "properties": {
 		   "county": "Walla Walla",
@@ -8396,7 +8377,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.04328, -118.38807]
+		   "coordinates": [-118.38807, 46.04328]
 	   },
 	   "properties": {
 		   "county": "Walla Walla",
@@ -8410,7 +8391,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.06457363, -118.3437207]
+		   "coordinates": [-118.3437207, 46.06457363]
 	   },
 	   "properties": {
 		   "county": "Walla Walla",
@@ -8424,7 +8405,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.13970224, -118.1571112]
+		   "coordinates": [-118.1571112, 46.13970224]
 	   },
 	   "properties": {
 		   "county": "Walla Walla",
@@ -8438,7 +8419,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.0644, -118.343666]
+		   "coordinates": [-118.343666, 46.0644]
 	   },
 	   "properties": {
 		   "county": "Walla Walla",
@@ -8452,7 +8433,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.06528, -118.344457]
+		   "coordinates": [-118.344457, 46.06528]
 	   },
 	   "properties": {
 		   "county": "Walla Walla",
@@ -8466,7 +8447,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.29733887, -118.3199581]
+		   "coordinates": [-118.3199581, 46.29733887]
 	   },
 	   "properties": {
 		   "county": "Walla Walla",
@@ -8480,7 +8461,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.04295, -118.67138]
+		   "coordinates": [-118.67138, 46.04295]
 	   },
 	   "properties": {
 		   "county": "Walla Walla",
@@ -8494,7 +8475,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.271509, -118.155195]
+		   "coordinates": [-118.155195, 46.271509]
 	   },
 	   "properties": {
 		   "county": "Walla Walla",
@@ -8508,7 +8489,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.07471, -118.30348]
+		   "coordinates": [-118.30348, 46.07471]
 	   },
 	   "properties": {
 		   "county": "Walla Walla",
@@ -8522,7 +8503,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.08362939, -118.9050372]
+		   "coordinates": [-118.9050372, 46.08362939]
 	   },
 	   "properties": {
 		   "county": "Walla Walla",
@@ -8536,7 +8517,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.718494, -122.20915]
+		   "coordinates": [-122.20915, 48.718494]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8550,7 +8531,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.770325, -122.446017]
+		   "coordinates": [-122.446017, 48.770325]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8564,7 +8545,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.76493393, -122.5089121]
+		   "coordinates": [-122.5089121, 48.76493393]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8578,7 +8559,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.935706, -122.730664]
+		   "coordinates": [-122.730664, 48.935706]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8592,7 +8573,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.994974, -122.749562]
+		   "coordinates": [-122.749562, 48.994974]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8606,7 +8587,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.919613, -122.638157]
+		   "coordinates": [-122.638157, 48.919613]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8620,7 +8601,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.824914, -122.214322]
+		   "coordinates": [-122.214322, 48.824914]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8634,7 +8615,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.920038, -122.341848]
+		   "coordinates": [-122.341848, 48.920038]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8648,7 +8629,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.843515, -122.592008]
+		   "coordinates": [-122.592008, 48.843515]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8662,7 +8643,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.917424, -122.138474]
+		   "coordinates": [-122.138474, 48.917424]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8676,7 +8657,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.792103, -122.626534]
+		   "coordinates": [-122.626534, 48.792103]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8690,7 +8671,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.94522, -122.452473]
+		   "coordinates": [-122.452473, 48.94522]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8704,7 +8685,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.924329, -122.081996]
+		   "coordinates": [-122.081996, 48.924329]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8718,7 +8699,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.864728, -122.485379]
+		   "coordinates": [-122.485379, 48.864728]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8732,7 +8713,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.885343, -122.350953]
+		   "coordinates": [-122.350953, 48.885343]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8746,7 +8727,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.985462, -123.066256]
+		   "coordinates": [-123.066256, 48.985462]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8760,7 +8741,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.732927, -122.47048]
+		   "coordinates": [-122.47048, 48.732927]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8774,7 +8755,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.715334, -122.33143]
+		   "coordinates": [-122.33143, 48.715334]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8788,7 +8769,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.998953, -122.266005]
+		   "coordinates": [-122.266005, 48.998953]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8802,7 +8783,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.796258, -122.498622]
+		   "coordinates": [-122.498622, 48.796258]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8816,7 +8797,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.754768, -122.480113]
+		   "coordinates": [-122.480113, 48.754768]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8830,7 +8811,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.753281, -122.480247]
+		   "coordinates": [-122.480247, 48.753281]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8844,7 +8825,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.75477602, -122.4799426]
+		   "coordinates": [-122.4799426, 48.75477602]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8858,7 +8839,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.738599, -122.486147]
+		   "coordinates": [-122.486147, 48.738599]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8872,7 +8853,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.738599, -122.486147]
+		   "coordinates": [-122.486147, 48.738599]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8886,7 +8867,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.736499, -122.48559]
+		   "coordinates": [-122.48559, 48.736499]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8900,7 +8881,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [48.731288, -122.488517]
+		   "coordinates": [-122.488517, 48.731288]
 	   },
 	   "properties": {
 		   "county": "Whatcom",
@@ -8914,7 +8895,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.883059, -117.364009]
+		   "coordinates": [-117.364009, 46.883059]
 	   },
 	   "properties": {
 		   "county": "Whitman",
@@ -8928,7 +8909,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.009053, -117.141814]
+		   "coordinates": [-117.141814, 47.009053]
 	   },
 	   "properties": {
 		   "county": "Whitman",
@@ -8942,7 +8923,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.1282131, -117.24257]
+		   "coordinates": [-117.24257, 47.1282131]
 	   },
 	   "properties": {
 		   "county": "Whitman",
@@ -8956,7 +8937,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.728984, -117.180415]
+		   "coordinates": [-117.180415, 46.728984]
 	   },
 	   "properties": {
 		   "county": "Whitman",
@@ -8970,7 +8951,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.728984, -117.180415]
+		   "coordinates": [-117.180415, 46.728984]
 	   },
 	   "properties": {
 		   "county": "Whitman",
@@ -8984,7 +8965,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.739635, -117.173884]
+		   "coordinates": [-117.173884, 46.739635]
 	   },
 	   "properties": {
 		   "county": "Whitman",
@@ -8998,7 +8979,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [47.0920241, -117.5800064]
+		   "coordinates": [-117.5800064, 47.0920241]
 	   },
 	   "properties": {
 		   "county": "Whitman",
@@ -9012,7 +8993,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.8829, -117.364]
+		   "coordinates": [-117.364, 46.8829]
 	   },
 	   "properties": {
 		   "county": "Whitman",
@@ -9026,7 +9007,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.73084, -117.162952]
+		   "coordinates": [-117.162952, 46.73084]
 	   },
 	   "properties": {
 		   "county": "Whitman",
@@ -9040,7 +9021,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.73084, -117.162952]
+		   "coordinates": [-117.162952, 46.73084]
 	   },
 	   "properties": {
 		   "county": "Whitman",
@@ -9054,7 +9035,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.73111, -117.16253]
+		   "coordinates": [-117.16253, 46.73111]
 	   },
 	   "properties": {
 		   "county": "Whitman",
@@ -9068,7 +9049,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.6048, -120.505]
+		   "coordinates": [-120.505, 46.6048]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9082,7 +9063,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.3234, -120.01]
+		   "coordinates": [-120.01, 46.3234]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9096,7 +9077,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.3755, -120.34]
+		   "coordinates": [-120.34, 46.3755]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9110,7 +9091,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.2552, -119.904]
+		   "coordinates": [-119.904, 46.2552]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9124,7 +9105,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.3416, -120.195]
+		   "coordinates": [-120.195, 46.3416]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9138,7 +9119,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.4038, -120.544]
+		   "coordinates": [-120.544, 46.4038]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9152,7 +9133,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.213, -119.997]
+		   "coordinates": [-119.997, 46.213]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9166,7 +9147,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.5565, -120.392]
+		   "coordinates": [-120.392, 46.5565]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9180,7 +9161,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.7311, -120.699]
+		   "coordinates": [-120.699, 46.7311]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9194,7 +9175,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.333218, -120.020686]
+		   "coordinates": [-120.020686, 46.333218]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9208,7 +9189,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.5017157, -120.4680149]
+		   "coordinates": [-120.4680149, 46.5017157]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9222,7 +9203,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.603955, -120.459246]
+		   "coordinates": [-120.459246, 46.603955]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9236,7 +9217,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.6543, -120.531]
+		   "coordinates": [-120.531, 46.6543]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9250,7 +9231,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.7028, -120.755]
+		   "coordinates": [-120.755, 46.7028]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9264,7 +9245,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.3751, -120.311]
+		   "coordinates": [-120.311, 46.3751]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9278,7 +9259,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.5575, -120.477]
+		   "coordinates": [-120.477, 46.5575]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9292,7 +9273,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.445699, -120.418117]
+		   "coordinates": [-120.418117, 46.445699]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9306,7 +9287,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.600601, -120.583286]
+		   "coordinates": [-120.583286, 46.600601]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9320,7 +9301,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.383458, -120.730429]
+		   "coordinates": [-120.730429, 46.383458]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9334,7 +9315,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.6042, -120.505]
+		   "coordinates": [-120.505, 46.6042]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9348,7 +9329,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.6044, -120.506]
+		   "coordinates": [-120.506, 46.6044]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9362,7 +9343,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.6044, -120.506]
+		   "coordinates": [-120.506, 46.6044]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9376,7 +9357,7 @@ WA 98201",
 	   "type": "Feature",
 	   "geometry": {
 		   "type": "Point",
-		   "coordinates": [46.4023, -120.262]
+		   "coordinates": [-120.262, 46.4023]
 	   },
 	   "properties": {
 		   "county": "Yakima",
@@ -9385,5 +9366,5 @@ WA 98201",
            "address": "503 First Ave., Zillah, WA 98953",
            "description": ""
 	   }
-   },
+   }
 ]}
