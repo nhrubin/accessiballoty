@@ -1,17 +1,16 @@
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.19.0/dist/maplibre-gl.mjs';
+import { LayerControl } from 'http://esm.sh/maplibre-gl-layer-control';
+
 
 const map = new maplibregl.Map({
     container: 'map', // container id
-    style: 'https://demotiles.maplibre.org/style.json', // style URL
+    style: 'https://tiles.openfreemap.org/styles/liberty', // style URL
     center: [-120.5238, 47.3865], // starting position [lng, lat]
-    zoom: 6, // starting zoom
+    zoom: 6.5, // starting zoom
     maplibreLogo: true
 });
 
-console.log("oh no");
-
 map.on('load', () => {
-    console.log("hellooooo");
     map.addSource('drop-boxes', {
         type: 'geojson',
         data: './data/drop-boxes.json'
@@ -28,4 +27,18 @@ map.on('load', () => {
             'circle-stroke-color': '#ffffff'
         }
     });
+
+    const layerControl = new LayerControl({
+        collapsed: false,
+        layers: ['drop-boxes'],
+        layerStates: {
+            'drop-boxes': {
+                visible: true,
+                opacity: 0.5,
+                name: 'Drop Box Locations'
+            }
+        }
+    });
+
+    map.addControl(layerControl, 'top-right');
 });
