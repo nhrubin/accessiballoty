@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "maplibre-gl-layer-control": "^0.20.0"
+  }
+}
