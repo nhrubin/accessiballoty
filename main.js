@@ -21,14 +21,22 @@ map.on('load', () => {
         source: 'drop-boxes',
         paint: {
             'circle-radius': 7,
-            'circle-color': '#2563eb',
+            'circle-color': [
+                'match',
+                ['get', 'locType'], 
+                'DROP BOX', '#2ecc71',   
+                'VOTING CENTER', '#3498db', 
+                '#95a5a6'
+            ],
             'circle-stroke-width': 2,
             'circle-stroke-color': '#ffffff'
         }
+
     });
 
     const layerControl = new LayerControl({
         collapsed: false,
+        showOpacitySlider: false,
         layers: ['drop-boxes'],
         layerStates: {
             'drop-boxes': {
