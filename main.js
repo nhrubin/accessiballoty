@@ -5,8 +5,7 @@ import { LayerControl } from 'https://esm.sh/maplibre-gl-layer-control';
 const map = new maplibregl.Map({
     container: 'map', // container id
     style: 'https://tiles.openfreemap.org/styles/liberty', // style URL
-    center: [-120.5238, 47.3865], // starting position [lng, lat]
-    zoom: 6.5, // starting zoom
+    bounds: [[-125.233643, 45.043831], [-116.416161, 49.502405]],
     maplibreLogo: true
 });
 
