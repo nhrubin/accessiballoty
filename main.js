@@ -1,5 +1,5 @@
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.19.0/dist/maplibre-gl.mjs';
-import { LayerControl } from 'http://esm.sh/maplibre-gl-layer-control';
+import { LayerControl } from 'https://esm.sh/maplibre-gl-layer-control';
 
 
 const map = new maplibregl.Map({
