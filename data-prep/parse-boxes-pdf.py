@@ -7,25 +7,6 @@ boxes = {
   "features": []
 }
 
-geojson_prefix = '''{
-   "type": "FeatureCollection",
-   "features": ['''
-geojson_template = Template('''{
-	   "type": "Feature",
-	   "geometry": {
-		   "type": "Point",
-		   "coordinates": [$lng, $lat]
-	   },
-	   "properties": {
-		   "county": "$county",
-           "name": "$name",
-           "locType": "$locType",
-           "address": "$address",
-           "description": "$desc"
-	   }
-   },''')
-geojson_suffix = ']}'
-
 with pdfplumber.open("data-prep/boxes.pdf") as pdf:
   for page in pdf.pages:
     table = page.extract_table()
